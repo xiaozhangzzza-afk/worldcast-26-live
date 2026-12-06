@@ -21751,11 +21751,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        41,
+        42,
         31,
-        28
+        27
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21783,11 +21783,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        48,
+        49,
         28,
-        24
+        23
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21815,11 +21815,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        41,
-        28,
-        31
+        40,
+        30,
+        30
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21847,11 +21847,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        54,
-        26,
+        53,
+        27,
         20
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21879,11 +21879,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        46,
-        24,
-        30
+        49,
+        26,
+        25
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21911,11 +21911,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        25,
         26,
-        49
+        27,
+        47
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21940,14 +21940,14 @@
       "awayCode": "ger.1:124",
       "homeName": "Schalke 04",
       "awayName": "Borussia Dortmund",
-      "predictedScore": "0–2",
-      "alternativeScore": "1–2",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        19,
+        20,
         23,
-        58
+        57
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -21975,11 +21975,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        18,
-        20,
-        62
+        19,
+        21,
+        60
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22008,10 +22008,10 @@
       "alternativeScore": "1–0",
       "probabilities": [
         48,
-        25,
-        27
+        24,
+        28
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22040,10 +22040,10 @@
       "alternativeScore": "0–1",
       "probabilities": [
         24,
-        27,
-        49
+        28,
+        48
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22071,11 +22071,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        27,
+        29,
         23,
-        50
+        48
       ],
-      "capturedAt": "2026-12-05T21:24:54.446Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22103,11 +22103,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        66,
-        21,
-        13
+        62,
+        24,
+        14
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22135,11 +22135,11 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–0",
       "probabilities": [
-        36,
+        35,
         33,
-        31
+        32
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22167,11 +22167,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        76,
-        15,
+        75,
+        16,
         9
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22199,11 +22199,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        47,
-        25,
+        46,
+        26,
         28
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22231,11 +22231,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        60,
+        64,
         21,
-        19
+        15
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -22455,11 +22455,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        61,
-        21,
-        18
+        63,
+        20,
+        17
       ],
-      "capturedAt": "2026-12-05T21:24:54.446Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -22519,11 +22519,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50,
+        51,
         21,
-        29
+        28
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -22551,11 +22551,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        83,
+        82,
         11,
-        6
+        7
       ],
-      "capturedAt": "2026-12-05T21:24:54.446Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -22807,11 +22807,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        42,
+        41,
         24,
-        34
+        35
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -23319,11 +23319,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        18,
-        22,
-        60
+        19,
+        23,
+        58
       ],
-      "capturedAt": "2026-12-05T21:24:54.446Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -23412,14 +23412,14 @@
       "awayCode": "uefa.europa.conf:105",
       "homeName": "Riga FC",
       "awayName": "Atalanta",
-      "predictedScore": "0–2",
-      "alternativeScore": "1–2",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        19,
-        22,
-        59
+        20,
+        23,
+        57
       ],
-      "capturedAt": "2026-12-04T15:55:38.111Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -23511,11 +23511,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        61,
+        60,
         21,
-        18
+        19
       ],
-      "capturedAt": "2026-12-04T23:00:30.334Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -23639,11 +23639,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        84,
+        83,
         10,
-        6
+        7
       ],
-      "capturedAt": "2026-11-30T21:41:52.300Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -23832,10 +23832,10 @@
       "alternativeScore": "0–1",
       "probabilities": [
         24,
-        24,
-        52
+        25,
+        51
       ],
-      "capturedAt": "2026-12-04T23:00:30.334Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -24436,14 +24436,14 @@
       "awayCode": "eng.1:361",
       "homeName": "Ipswich Town",
       "awayName": "Newcastle United",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        32,
+        29,
         26,
-        42
+        45
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -24887,11 +24887,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
+        29,
         27,
-        27,
-        46
+        44
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -25463,11 +25463,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        82,
-        11,
+        83,
+        10,
         7
       ],
-      "capturedAt": "2026-12-06T02:33:55.975Z",
+      "capturedAt": "2026-12-06T10:50:39.619Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28077,5 +28077,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-06T02:33:55.982Z"
+  "updatedAt": "2026-12-06T10:50:39.633Z"
 }
