@@ -26445,11 +26445,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        46,
-        26,
-        28
+        48,
+        25,
+        27
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26701,11 +26701,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        19,
+        18,
         21,
-        60
+        61
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26922,14 +26922,14 @@
       "awayCode": "ita.1:112",
       "homeName": "Frosinone",
       "awayName": "Lazio",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        33,
+        32,
         25,
-        42
+        43
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -26957,11 +26957,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        69,
-        17,
-        14
+        71,
+        16,
+        13
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -26989,11 +26989,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        12,
-        17,
-        71
+        11,
+        16,
+        73
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -27245,11 +27245,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        69,
+        68,
         19,
-        12
+        13
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -27469,11 +27469,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        32,
-        26,
+        31,
+        27,
         42
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -27597,11 +27597,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        58,
-        23,
-        19
+        60,
+        22,
+        18
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -27789,11 +27789,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        47,
-        26,
+        48,
+        25,
         27
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28141,11 +28141,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        48,
-        24,
+        47,
+        25,
         28
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31907,6 +31907,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875129",
+      "competitionId": "ita.1",
+      "date": "2027-01-15T17:30:00.000Z",
+      "homeCode": "ita.1:115",
+      "awayCode": "ita.1:110",
+      "homeName": "Parma",
+      "awayName": "Internazionale",
+      "predictedScore": "1–2",
+      "alternativeScore": "1–1",
+      "probabilities": [
+        25.43,
+        21.4,
+        53.17
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        15.57,
+        5.14,
+        3.19,
+        7.97,
+        11.11,
+        14.25,
+        1.89,
+        5.14,
+        35.74
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401884672",
       "competitionId": "ger.1",
       "date": "2027-01-15T19:30:00.000Z",
@@ -31971,6 +32003,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875030",
+      "competitionId": "ita.1",
+      "date": "2027-01-15T19:45:00.000Z",
+      "homeCode": "ita.1:105",
+      "awayCode": "ita.1:104",
+      "homeName": "Atalanta",
+      "awayName": "AS Roma",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–1",
+      "probabilities": [
+        51.98,
+        20.8,
+        27.22
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        34.96,
+        5.27,
+        2.16,
+        13.59,
+        10.27,
+        8.19,
+        3.41,
+        5.27,
+        16.88
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401878724",
       "competitionId": "eng.1",
       "date": "2027-01-16T12:30:00.000Z",
@@ -31999,6 +32063,38 @@
         2.68,
         5.45,
         21.66
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401874846",
+      "competitionId": "ita.1",
+      "date": "2027-01-16T14:00:00.000Z",
+      "homeCode": "ita.1:2925",
+      "awayCode": "ita.1:2572",
+      "homeName": "Cagliari",
+      "awayName": "Como",
+      "predictedScore": "0–1",
+      "alternativeScore": "0–2",
+      "probabilities": [
+        17.49,
+        23.44,
+        59.07
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        10.13,
+        4.23,
+        2.28,
+        6.44,
+        14.97,
+        17.28,
+        0.92,
+        4.23,
+        39.52
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32355,6 +32451,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401874796",
+      "competitionId": "ita.1",
+      "date": "2027-01-16T17:00:00.000Z",
+      "homeCode": "ita.1:112",
+      "awayCode": "ita.1:107",
+      "homeName": "Lazio",
+      "awayName": "Bologna",
+      "predictedScore": "1–1",
+      "alternativeScore": "2–1",
+      "probabilities": [
+        52.01,
+        23.28,
+        24.71
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        34.38,
+        5,
+        1.56,
+        14.93,
+        13.29,
+        8.24,
+        2.69,
+        5,
+        14.91
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401878725",
       "competitionId": "eng.1",
       "date": "2027-01-16T17:30:00.000Z",
@@ -32547,6 +32675,70 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875092",
+      "competitionId": "ita.1",
+      "date": "2027-01-16T19:45:00.000Z",
+      "homeCode": "ita.1:114",
+      "awayCode": "ita.1:109",
+      "homeName": "Napoli",
+      "awayName": "Fiorentina",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–0",
+      "probabilities": [
+        45.06,
+        25.53,
+        29.41
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        28.87,
+        5.1,
+        1.64,
+        13.94,
+        15.33,
+        9.88,
+        2.25,
+        5.1,
+        17.89
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875048",
+      "competitionId": "ita.1",
+      "date": "2027-01-17T11:30:00.000Z",
+      "homeCode": "ita.1:113",
+      "awayCode": "ita.1:118",
+      "homeName": "Lecce",
+      "awayName": "Udinese",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–0",
+      "probabilities": [
+        42.39,
+        26.3,
+        31.31
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        26.83,
+        5.1,
+        1.66,
+        13.48,
+        16.1,
+        10.55,
+        2.07,
+        5.1,
+        19.11
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401878726",
       "competitionId": "eng.1",
       "date": "2027-01-17T14:00:00.000Z",
@@ -32607,6 +32799,38 @@
         2.15,
         5.04,
         17.62
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401874818",
+      "competitionId": "ita.1",
+      "date": "2027-01-17T14:00:00.000Z",
+      "homeCode": "ita.1:3997",
+      "awayCode": "ita.1:4007",
+      "homeName": "Sassuolo",
+      "awayName": "Monza",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–2",
+      "probabilities": [
+        32.8,
+        24.03,
+        43.17
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        20.4,
+        5.35,
+        2.53,
+        10.33,
+        13.33,
+        12.85,
+        2.07,
+        5.35,
+        27.79
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32739,6 +32963,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875010",
+      "competitionId": "ita.1",
+      "date": "2027-01-17T17:00:00.000Z",
+      "homeCode": "ita.1:103",
+      "awayCode": "ita.1:239",
+      "homeName": "AC Milan",
+      "awayName": "Torino",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
+      "probabilities": [
+        70.97,
+        16.7,
+        12.33
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        50.98,
+        3.76,
+        0.91,
+        16.85,
+        9.17,
+        4.26,
+        3.16,
+        3.76,
+        7.15
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401876356",
       "competitionId": "fra.1",
       "date": "2027-01-17T19:45:00.000Z",
@@ -32767,6 +33023,38 @@
         1.07,
         4.44,
         23.98
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875059",
+      "competitionId": "ita.1",
+      "date": "2027-01-17T19:45:00.000Z",
+      "homeCode": "ita.1:111",
+      "awayCode": "ita.1:3263",
+      "homeName": "Juventus",
+      "awayName": "Genoa",
+      "predictedScore": "2–1",
+      "alternativeScore": "2–0",
+      "probabilities": [
+        68.49,
+        17.24,
+        14.27
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        48.81,
+        4.07,
+        1.11,
+        16.3,
+        9.11,
+        4.77,
+        3.37,
+        4.07,
+        8.39
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33091,297 +33379,9 @@
       "htftModel": "local-poisson-v1"
     },
     {
-      "id": "401875010",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:103",
-      "awayCode": "ita.1:239",
-      "homeName": "AC Milan",
-      "awayName": "Torino",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
-      "probabilities": [
-        70.97,
-        16.7,
-        12.33
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        50.98,
-        3.76,
-        0.91,
-        16.85,
-        9.17,
-        4.26,
-        3.16,
-        3.76,
-        7.15
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875030",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:105",
-      "awayCode": "ita.1:104",
-      "homeName": "Atalanta",
-      "awayName": "AS Roma",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
-      "probabilities": [
-        51.98,
-        20.8,
-        27.22
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        34.96,
-        5.27,
-        2.16,
-        13.59,
-        10.27,
-        8.19,
-        3.41,
-        5.27,
-        16.88
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874846",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:2925",
-      "awayCode": "ita.1:2572",
-      "homeName": "Cagliari",
-      "awayName": "Como",
-      "predictedScore": "0–1",
-      "alternativeScore": "0–2",
-      "probabilities": [
-        17.49,
-        23.44,
-        59.07
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        10.13,
-        4.23,
-        2.28,
-        6.44,
-        14.97,
-        17.28,
-        0.92,
-        4.23,
-        39.52
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875059",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:111",
-      "awayCode": "ita.1:3263",
-      "homeName": "Juventus",
-      "awayName": "Genoa",
-      "predictedScore": "2–1",
-      "alternativeScore": "2–0",
-      "probabilities": [
-        68.49,
-        17.24,
-        14.27
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        48.81,
-        4.07,
-        1.11,
-        16.3,
-        9.11,
-        4.77,
-        3.37,
-        4.07,
-        8.39
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874796",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:112",
-      "awayCode": "ita.1:107",
-      "homeName": "Lazio",
-      "awayName": "Bologna",
-      "predictedScore": "1–1",
-      "alternativeScore": "2–1",
-      "probabilities": [
-        52.01,
-        23.28,
-        24.71
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        34.38,
-        5,
-        1.56,
-        14.93,
-        13.29,
-        8.24,
-        2.69,
-        5,
-        14.91
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875048",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:113",
-      "awayCode": "ita.1:118",
-      "homeName": "Lecce",
-      "awayName": "Udinese",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
-      "probabilities": [
-        42.39,
-        26.3,
-        31.31
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        26.83,
-        5.1,
-        1.66,
-        13.48,
-        16.1,
-        10.55,
-        2.07,
-        5.1,
-        19.11
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875092",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:114",
-      "awayCode": "ita.1:109",
-      "homeName": "Napoli",
-      "awayName": "Fiorentina",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
-      "probabilities": [
-        45.06,
-        25.53,
-        29.41
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        28.87,
-        5.1,
-        1.64,
-        13.94,
-        15.33,
-        9.88,
-        2.25,
-        5.1,
-        17.89
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875129",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:115",
-      "awayCode": "ita.1:110",
-      "homeName": "Parma",
-      "awayName": "Internazionale",
-      "predictedScore": "1–2",
-      "alternativeScore": "1–1",
-      "probabilities": [
-        25.43,
-        21.4,
-        53.17
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        15.57,
-        5.14,
-        3.19,
-        7.97,
-        11.11,
-        14.25,
-        1.89,
-        5.14,
-        35.74
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874818",
-      "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
-      "homeCode": "ita.1:3997",
-      "awayCode": "ita.1:4007",
-      "homeName": "Sassuolo",
-      "awayName": "Monza",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–2",
-      "probabilities": [
-        32.8,
-        24.03,
-        43.17
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        20.4,
-        5.35,
-        2.53,
-        10.33,
-        13.33,
-        12.85,
-        2.07,
-        5.35,
-        27.79
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
       "id": "401875132",
       "competitionId": "ita.1",
-      "date": "2027-01-17T20:00:00.000Z",
+      "date": "2027-01-18T19:45:00.000Z",
       "homeCode": "ita.1:17530",
       "awayCode": "ita.1:4057",
       "homeName": "Venezia",
@@ -33393,7 +33393,7 @@
         23.69,
         46.9
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
@@ -34659,6 +34659,102 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875024",
+      "competitionId": "ita.1",
+      "date": "2027-01-22T19:45:00.000Z",
+      "homeCode": "ita.1:107",
+      "awayCode": "ita.1:105",
+      "homeName": "Bologna",
+      "awayName": "Atalanta",
+      "predictedScore": "1–1",
+      "alternativeScore": "2–1",
+      "probabilities": [
+        43.47,
+        23.51,
+        33.02
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        28.1,
+        5.4,
+        2.18,
+        12.72,
+        12.71,
+        10.22,
+        2.65,
+        5.4,
+        20.62
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875135",
+      "competitionId": "ita.1",
+      "date": "2027-01-23T14:00:00.000Z",
+      "homeCode": "ita.1:3263",
+      "awayCode": "ita.1:115",
+      "homeName": "Genoa",
+      "awayName": "Parma",
+      "predictedScore": "1–0",
+      "alternativeScore": "1–1",
+      "probabilities": [
+        51.85,
+        24.93,
+        23.22
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        33.88,
+        4.75,
+        1.26,
+        15.67,
+        15.44,
+        8.18,
+        2.29,
+        4.75,
+        13.78
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401874790",
+      "competitionId": "ita.1",
+      "date": "2027-01-23T14:00:00.000Z",
+      "homeCode": "ita.1:113",
+      "awayCode": "ita.1:239",
+      "homeName": "Lecce",
+      "awayName": "Torino",
+      "predictedScore": "1–1",
+      "alternativeScore": "0–1",
+      "probabilities": [
+        35.1,
+        25.19,
+        39.71
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        21.86,
+        5.3,
+        2.21,
+        11.22,
+        14.6,
+        12.39,
+        2.02,
+        5.3,
+        25.1
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401884660",
       "competitionId": "ger.1",
       "date": "2027-01-23T14:30:00.000Z",
@@ -34883,6 +34979,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401874856",
+      "competitionId": "ita.1",
+      "date": "2027-01-23T17:00:00.000Z",
+      "homeCode": "ita.1:110",
+      "awayCode": "ita.1:17530",
+      "homeName": "Internazionale",
+      "awayName": "Venezia",
+      "predictedScore": "2–0",
+      "alternativeScore": "1–0",
+      "probabilities": [
+        70.5,
+        17.52,
+        11.98
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        50.21,
+        3.68,
+        0.8,
+        17.43,
+        10.16,
+        4.28,
+        2.87,
+        3.68,
+        6.89
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401878720",
       "competitionId": "eng.1",
       "date": "2027-01-23T17:30:00.000Z",
@@ -35075,6 +35203,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401874824",
+      "competitionId": "ita.1",
+      "date": "2027-01-23T19:45:00.000Z",
+      "homeCode": "ita.1:104",
+      "awayCode": "ita.1:118",
+      "homeName": "AS Roma",
+      "awayName": "Udinese",
+      "predictedScore": "2–0",
+      "alternativeScore": "3–0",
+      "probabilities": [
+        74.54,
+        15.36,
+        10.1
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        54.37,
+        3.37,
+        0.73,
+        17.16,
+        8.61,
+        3.58,
+        3.02,
+        3.37,
+        5.79
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401879164",
       "competitionId": "eng.1",
       "date": "2027-01-23T20:00:00.000Z",
@@ -35103,6 +35263,38 @@
         2.42,
         4.68,
         12.82
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875022",
+      "competitionId": "ita.1",
+      "date": "2027-01-24T11:30:00.000Z",
+      "homeCode": "ita.1:109",
+      "awayCode": "ita.1:3997",
+      "homeName": "Fiorentina",
+      "awayName": "Sassuolo",
+      "predictedScore": "2–1",
+      "alternativeScore": "2–0",
+      "probabilities": [
+        65.21,
+        19.01,
+        15.78
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        45.6,
+        4.24,
+        1.12,
+        16.52,
+        10.52,
+        5.39,
+        3.1,
+        4.24,
+        9.27
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35267,6 +35459,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401874804",
+      "competitionId": "ita.1",
+      "date": "2027-01-24T14:00:00.000Z",
+      "homeCode": "ita.1:2572",
+      "awayCode": "ita.1:114",
+      "homeName": "Como",
+      "awayName": "Napoli",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–0",
+      "probabilities": [
+        64.38,
+        21.43,
+        14.19
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        44.03,
+        3.87,
+        0.76,
+        18,
+        13.68,
+        5.31,
+        2.35,
+        3.87,
+        8.13
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401884661",
       "competitionId": "ger.1",
       "date": "2027-01-24T14:30:00.000Z",
@@ -35395,6 +35619,38 @@
       "htftModel": "local-poisson-v1"
     },
     {
+      "id": "401875061",
+      "competitionId": "ita.1",
+      "date": "2027-01-24T17:00:00.000Z",
+      "homeCode": "ita.1:4057",
+      "awayCode": "ita.1:103",
+      "homeName": "Frosinone",
+      "awayName": "AC Milan",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–2",
+      "probabilities": [
+        38.43,
+        21.1,
+        40.47
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        24.84,
+        5.58,
+        3.12,
+        10.57,
+        9.93,
+        11.01,
+        3.01,
+        5.58,
+        26.36
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
       "id": "401884663",
       "competitionId": "ger.1",
       "date": "2027-01-24T18:30:00.000Z",
@@ -35455,6 +35711,38 @@
         2.09,
         5.21,
         21.07
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875012",
+      "competitionId": "ita.1",
+      "date": "2027-01-24T19:45:00.000Z",
+      "homeCode": "ita.1:111",
+      "awayCode": "ita.1:2925",
+      "homeName": "Juventus",
+      "awayName": "Cagliari",
+      "predictedScore": "2–0",
+      "alternativeScore": "3–0",
+      "probabilities": [
+        77.91,
+        13.82,
+        8.27
+      ],
+      "capturedAt": "2026-12-16T07:30:18.641Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        57.81,
+        3.01,
+        0.6,
+        17.16,
+        7.81,
+        2.97,
+        2.93,
+        3.01,
+        4.7
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35779,297 +36067,9 @@
       "htftModel": "local-poisson-v1"
     },
     {
-      "id": "401874824",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:104",
-      "awayCode": "ita.1:118",
-      "homeName": "AS Roma",
-      "awayName": "Udinese",
-      "predictedScore": "2–0",
-      "alternativeScore": "3–0",
-      "probabilities": [
-        74.54,
-        15.36,
-        10.1
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        54.37,
-        3.37,
-        0.73,
-        17.16,
-        8.61,
-        3.58,
-        3.02,
-        3.37,
-        5.79
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875024",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:107",
-      "awayCode": "ita.1:105",
-      "homeName": "Bologna",
-      "awayName": "Atalanta",
-      "predictedScore": "1–1",
-      "alternativeScore": "2–1",
-      "probabilities": [
-        43.47,
-        23.51,
-        33.02
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        28.1,
-        5.4,
-        2.18,
-        12.72,
-        12.71,
-        10.22,
-        2.65,
-        5.4,
-        20.62
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874804",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:2572",
-      "awayCode": "ita.1:114",
-      "homeName": "Como",
-      "awayName": "Napoli",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–0",
-      "probabilities": [
-        64.38,
-        21.43,
-        14.19
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        44.03,
-        3.87,
-        0.76,
-        18,
-        13.68,
-        5.31,
-        2.35,
-        3.87,
-        8.13
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875022",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:109",
-      "awayCode": "ita.1:3997",
-      "homeName": "Fiorentina",
-      "awayName": "Sassuolo",
-      "predictedScore": "2–1",
-      "alternativeScore": "2–0",
-      "probabilities": [
-        65.21,
-        19.01,
-        15.78
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        45.6,
-        4.24,
-        1.12,
-        16.52,
-        10.52,
-        5.39,
-        3.1,
-        4.24,
-        9.27
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875061",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:4057",
-      "awayCode": "ita.1:103",
-      "homeName": "Frosinone",
-      "awayName": "AC Milan",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–2",
-      "probabilities": [
-        38.43,
-        21.1,
-        40.47
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        24.84,
-        5.58,
-        3.12,
-        10.57,
-        9.93,
-        11.01,
-        3.01,
-        5.58,
-        26.36
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875135",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:3263",
-      "awayCode": "ita.1:115",
-      "homeName": "Genoa",
-      "awayName": "Parma",
-      "predictedScore": "1–0",
-      "alternativeScore": "1–1",
-      "probabilities": [
-        51.85,
-        24.93,
-        23.22
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        33.88,
-        4.75,
-        1.26,
-        15.67,
-        15.44,
-        8.18,
-        2.29,
-        4.75,
-        13.78
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874856",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:110",
-      "awayCode": "ita.1:17530",
-      "homeName": "Internazionale",
-      "awayName": "Venezia",
-      "predictedScore": "2–0",
-      "alternativeScore": "1–0",
-      "probabilities": [
-        70.5,
-        17.52,
-        11.98
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        50.21,
-        3.68,
-        0.8,
-        17.43,
-        10.16,
-        4.28,
-        2.87,
-        3.68,
-        6.89
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401875012",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:111",
-      "awayCode": "ita.1:2925",
-      "homeName": "Juventus",
-      "awayName": "Cagliari",
-      "predictedScore": "2–0",
-      "alternativeScore": "3–0",
-      "probabilities": [
-        77.91,
-        13.82,
-        8.27
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        57.81,
-        3.01,
-        0.6,
-        17.16,
-        7.81,
-        2.97,
-        2.93,
-        3.01,
-        4.7
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
-      "id": "401874790",
-      "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
-      "homeCode": "ita.1:113",
-      "awayCode": "ita.1:239",
-      "homeName": "Lecce",
-      "awayName": "Torino",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
-      "probabilities": [
-        35.1,
-        25.19,
-        39.71
-      ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        21.86,
-        5.3,
-        2.21,
-        11.22,
-        14.6,
-        12.39,
-        2.02,
-        5.3,
-        25.1
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
       "id": "401874863",
       "competitionId": "ita.1",
-      "date": "2027-01-24T20:00:00.000Z",
+      "date": "2027-01-25T19:45:00.000Z",
       "homeCode": "ita.1:4007",
       "awayCode": "ita.1:112",
       "homeName": "Monza",
@@ -36081,7 +36081,7 @@
         21.56,
         52.03
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-16T07:30:18.641Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
@@ -38787,5 +38787,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-15T15:45:07.573Z"
+  "updatedAt": "2026-12-16T07:30:18.650Z"
 }
