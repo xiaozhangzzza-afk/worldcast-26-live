@@ -26381,11 +26381,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        91,
-        6,
+        92,
+        5,
         3
       ],
-      "capturedAt": "2026-12-17T00:22:08.775Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26413,11 +26413,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        80,
+        81,
         13,
-        7
+        6
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26445,11 +26445,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        51,
+        50,
         24,
-        25
+        26
       ],
-      "capturedAt": "2026-12-17T00:22:08.775Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26541,11 +26541,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        39,
+        40,
         28,
-        33
+        32
       ],
-      "capturedAt": "2026-12-15T15:45:07.562Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26765,11 +26765,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        57,
-        22,
-        21
+        55,
+        23,
+        22
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26829,11 +26829,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        41,
-        25,
-        34
+        40,
+        24,
+        36
       ],
-      "capturedAt": "2026-12-14T21:41:13.621Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -26890,14 +26890,14 @@
       "awayCode": "uefa.europa.conf:997",
       "homeName": "Red Star Belgrade",
       "awayName": "Trabzonspor",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        42,
+        43,
         26,
-        32
+        31
       ],
-      "capturedAt": "2026-12-16T18:18:11.160Z",
+      "capturedAt": "2026-12-17T06:17:57.346Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -38787,5 +38787,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-17T00:22:08.784Z"
+  "updatedAt": "2026-12-17T06:17:57.355Z"
 }
