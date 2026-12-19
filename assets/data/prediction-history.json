@@ -27243,11 +27243,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        65,
+        66,
         18,
-        17
+        16
       ],
-      "capturedAt": "2026-12-18T22:29:04.859Z",
+      "capturedAt": "2026-12-19T01:35:15.946Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -27851,11 +27851,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        46,
+        47,
         29,
-        25
+        24
       ],
-      "capturedAt": "2026-12-18T22:29:04.859Z",
+      "capturedAt": "2026-12-19T01:35:15.946Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -38913,5 +38913,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-18T22:29:04.866Z"
+  "updatedAt": "2026-12-19T01:35:15.952Z"
 }
