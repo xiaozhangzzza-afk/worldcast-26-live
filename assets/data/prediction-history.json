@@ -30926,14 +30926,14 @@
       "awayCode": "ger.1:2950",
       "homeName": "Borussia Dortmund",
       "awayName": "Mainz",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        58,
+        57,
         22,
-        20
+        21
       ],
-      "capturedAt": "2026-12-19T20:28:51.727Z",
+      "capturedAt": "2026-12-20T02:05:41.572Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31118,14 +31118,14 @@
       "awayCode": "ger.1:11420",
       "homeName": "SC Paderborn 07",
       "awayName": "RB Leipzig",
-      "predictedScore": "1–2",
-      "alternativeScore": "0–1",
+      "predictedScore": "0–2",
+      "alternativeScore": "1–2",
       "probabilities": [
-        22,
-        21,
-        57
+        20,
+        20,
+        60
       ],
-      "capturedAt": "2026-12-19T20:28:51.727Z",
+      "capturedAt": "2026-12-20T02:05:41.572Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39015,5 +39015,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-19T23:23:25.739Z"
+  "updatedAt": "2026-12-20T02:05:41.585Z"
 }
