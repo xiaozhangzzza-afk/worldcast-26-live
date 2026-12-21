@@ -28472,10 +28472,10 @@
       "alternativeScore": "1–0",
       "probabilities": [
         47,
-        24,
-        29
+        25,
+        28
       ],
-      "capturedAt": "2026-12-20T18:39:43.964Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28663,11 +28663,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        17,
+        16,
         21,
-        62
+        63
       ],
-      "capturedAt": "2026-12-21T00:57:58.058Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28728,10 +28728,10 @@
       "alternativeScore": "0–1",
       "probabilities": [
         21,
-        23,
-        56
+        22,
+        57
       ],
-      "capturedAt": "2026-12-20T18:39:43.964Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28951,11 +28951,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        29,
+        27,
         25,
-        46
+        48
       ],
-      "capturedAt": "2026-12-21T00:57:58.058Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28983,11 +28983,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        19,
+        18,
         23,
-        58
+        59
       ],
-      "capturedAt": "2026-12-21T00:57:58.058Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29012,14 +29012,14 @@
       "awayCode": "eng.1:366",
       "homeName": "Manchester United",
       "awayName": "Sunderland",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        56,
-        24,
-        20
+        58,
+        23,
+        19
       ],
-      "capturedAt": "2026-12-21T00:57:58.058Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29079,11 +29079,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        35,
+        36,
         24,
-        41
+        40
       ],
-      "capturedAt": "2026-12-21T00:57:58.058Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31060,16 +31060,16 @@
       "awayCode": "esp.1:2922",
       "homeName": "Elche",
       "awayName": "Getafe",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        34.55,
-        29.88,
-        35.57
+        39,
+        30,
+        31
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         20.94,
@@ -31092,16 +31092,16 @@
       "awayCode": "esp.1:87",
       "homeName": "Atlético Madrid",
       "awayName": "Racing Santander",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        55.42,
-        19.67,
-        24.91
+        78,
+        13,
+        9
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         37.88,
@@ -31316,16 +31316,16 @@
       "awayCode": "esp.1:101",
       "homeName": "Deportivo",
       "awayName": "Rayo Vallecano",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        30.76,
-        26.1,
-        43.14
+        40,
+        28,
+        32
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         18.75,
@@ -31412,16 +31412,16 @@
       "awayCode": "esp.1:99",
       "homeName": "Valencia",
       "awayName": "Málaga",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        59.88,
-        20.47,
-        19.65
+        58,
+        24,
+        18
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         41.05,
@@ -31477,15 +31477,15 @@
       "homeName": "Real Madrid",
       "awayName": "Levante",
       "predictedScore": "2–0",
-      "alternativeScore": "3–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        76.37,
-        14.35,
-        9.28
+        88,
+        7,
+        5
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         56.34,
@@ -31540,16 +31540,16 @@
       "awayCode": "esp.1:89",
       "homeName": "Alavés",
       "awayName": "Real Sociedad",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        56.76,
-        19.29,
-        23.95
+        40,
+        27,
+        33
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         39.04,
@@ -31668,16 +31668,16 @@
       "awayCode": "esp.1:244",
       "homeName": "Espanyol",
       "awayName": "Real Betis",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        37.75,
-        29.5,
-        32.75
+        32,
+        27,
+        41
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         23.15,
@@ -31764,16 +31764,16 @@
       "awayCode": "esp.1:102",
       "homeName": "Athletic Club",
       "awayName": "Villarreal",
-      "predictedScore": "1–1",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        38.53,
-        23.54,
-        37.93
+        48,
+        25,
+        27
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         24.53,
@@ -31829,15 +31829,15 @@
       "homeName": "Osasuna",
       "awayName": "Barcelona",
       "predictedScore": "0–2",
-      "alternativeScore": "0–3",
+      "alternativeScore": "1–2",
       "probabilities": [
-        8.66,
-        13.22,
-        78.12
+        11,
+        16,
+        73
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         4.97,
@@ -31924,16 +31924,16 @@
       "awayCode": "esp.1:85",
       "homeName": "Sevilla",
       "awayName": "Celta Vigo",
-      "predictedScore": "2–0",
+      "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        68.4,
-        18.93,
-        12.67
+        49,
+        27,
+        24
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         47.97,
@@ -34807,11 +34807,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        13,
-        20,
-        67
+        12,
+        19,
+        69
       ],
-      "capturedAt": "2026-12-20T18:39:43.964Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -34840,10 +34840,10 @@
       "alternativeScore": "2–1",
       "probabilities": [
         66,
-        19,
-        15
+        20,
+        14
       ],
-      "capturedAt": "2026-12-19T06:56:26.147Z",
+      "capturedAt": "2026-12-21T16:48:09.030Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -39117,5 +39117,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-21T07:04:22.747Z"
+  "updatedAt": "2026-12-21T16:48:09.038Z"
 }
