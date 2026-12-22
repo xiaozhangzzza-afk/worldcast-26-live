@@ -29315,11 +29315,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        42,
-        28,
+        41,
+        29,
         30
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-22T18:03:07.968Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29699,11 +29699,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        10,
+        9,
         14,
-        76
+        77
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-22T18:03:07.968Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31417,38 +31417,6 @@
       "htftModel": "local-poisson-v1"
     },
     {
-      "id": "401882737",
-      "competitionId": "esp.1",
-      "date": "2027-01-09T17:30:00.000Z",
-      "homeCode": "esp.1:94",
-      "awayCode": "esp.1:99",
-      "homeName": "Valencia",
-      "awayName": "Málaga",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
-      "probabilities": [
-        58,
-        24,
-        18
-      ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
-      "modelVersion": "odds-rule-v1",
-      "basis": "public pre-match odds + illustrative score rules",
-      "isCup": false,
-      "htft": [
-        41.21,
-        4.66,
-        1.4,
-        15.74,
-        11.09,
-        6.47,
-        3.13,
-        4.66,
-        11.64
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
       "id": "401874997",
       "competitionId": "ita.1",
       "date": "2027-01-09T19:45:00.000Z",
@@ -31669,6 +31637,38 @@
         3.25,
         4,
         8.09
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401882737",
+      "competitionId": "esp.1",
+      "date": "2027-01-10T15:15:00.000Z",
+      "homeCode": "esp.1:94",
+      "awayCode": "esp.1:99",
+      "homeName": "Valencia",
+      "awayName": "Málaga",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
+      "probabilities": [
+        57,
+        24,
+        19
+      ],
+      "capturedAt": "2026-12-22T18:03:07.968Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
+      "isCup": false,
+      "htft": [
+        41.21,
+        4.66,
+        1.4,
+        15.74,
+        11.09,
+        6.47,
+        3.13,
+        4.66,
+        11.64
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -34435,11 +34435,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        25,
+        26,
         28,
-        47
+        46
       ],
-      "capturedAt": "2026-12-19T23:23:25.728Z",
+      "capturedAt": "2026-12-22T18:03:07.968Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -35033,38 +35033,6 @@
       "htftModel": "local-poisson-v1"
     },
     {
-      "id": "401875135",
-      "competitionId": "ita.1",
-      "date": "2027-01-23T14:00:00.000Z",
-      "homeCode": "ita.1:3263",
-      "awayCode": "ita.1:115",
-      "homeName": "Genoa",
-      "awayName": "Parma",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
-      "probabilities": [
-        47.71,
-        24.94,
-        27.35
-      ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
-      "isCup": false,
-      "htft": [
-        30.89,
-        5.05,
-        1.57,
-        14.45,
-        14.84,
-        9.23,
-        2.37,
-        5.05,
-        16.55
-      ],
-      "htftModel": "local-poisson-v1"
-    },
-    {
       "id": "401874790",
       "competitionId": "ita.1",
       "date": "2027-01-23T14:00:00.000Z",
@@ -35093,6 +35061,38 @@
         1.86,
         5.24,
         27.95
+      ],
+      "htftModel": "local-poisson-v1"
+    },
+    {
+      "id": "401875022",
+      "competitionId": "ita.1",
+      "date": "2027-01-23T14:00:00.000Z",
+      "homeCode": "ita.1:109",
+      "awayCode": "ita.1:3997",
+      "homeName": "Fiorentina",
+      "awayName": "Sassuolo",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–1",
+      "probabilities": [
+        52.87,
+        21.22,
+        25.91
+      ],
+      "capturedAt": "2026-12-22T18:03:07.968Z",
+      "modelVersion": "local-poisson-v1",
+      "basis": "completed regulation-time results + independent Poisson baseline",
+      "isCup": false,
+      "htft": [
+        35.54,
+        5.18,
+        1.96,
+        14.07,
+        10.86,
+        8.03,
+        3.26,
+        5.18,
+        15.92
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35609,34 +35609,34 @@
       "htftModel": "local-poisson-v1"
     },
     {
-      "id": "401875022",
+      "id": "401875135",
       "competitionId": "ita.1",
       "date": "2027-01-24T11:30:00.000Z",
-      "homeCode": "ita.1:109",
-      "awayCode": "ita.1:3997",
-      "homeName": "Fiorentina",
-      "awayName": "Sassuolo",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "homeCode": "ita.1:3263",
+      "awayCode": "ita.1:115",
+      "homeName": "Genoa",
+      "awayName": "Parma",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        52.87,
-        21.22,
-        25.91
+        47.71,
+        24.94,
+        27.35
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
+      "capturedAt": "2026-12-22T18:03:07.968Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        35.54,
-        5.18,
-        1.96,
-        14.07,
-        10.86,
-        8.03,
-        3.26,
-        5.18,
-        15.92
+        30.89,
+        5.05,
+        1.57,
+        14.45,
+        14.84,
+        9.23,
+        2.37,
+        5.05,
+        16.55
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-22T11:19:07.248Z"
+  "updatedAt": "2026-12-22T18:03:07.980Z"
 }
