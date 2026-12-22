@@ -28512,14 +28512,14 @@
       "awayCode": "eng.1:357",
       "homeName": "Aston Villa",
       "awayName": "Leeds United",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        42,
-        28,
-        30
+        44,
+        27,
+        29
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-22T11:19:07.236Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28867,11 +28867,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        38,
-        26,
+        37,
+        27,
         36
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-22T11:19:07.236Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29091,11 +29091,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        36,
+        35,
         24,
-        40
+        41
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-22T11:19:07.236Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30243,11 +30243,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        26,
-        24,
-        50
+        25,
+        23,
+        52
       ],
-      "capturedAt": "2026-12-22T03:58:43.947Z",
+      "capturedAt": "2026-12-22T11:19:07.236Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-22T03:58:43.959Z"
+  "updatedAt": "2026-12-22T11:19:07.248Z"
 }
