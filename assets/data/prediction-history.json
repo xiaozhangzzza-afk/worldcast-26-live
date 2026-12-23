@@ -28515,11 +28515,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        44,
+        43,
         27,
-        29
+        30
       ],
-      "capturedAt": "2026-12-22T11:19:07.236Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28548,10 +28548,10 @@
       "alternativeScore": "1–0",
       "probabilities": [
         51,
-        28,
-        21
+        27,
+        22
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28640,14 +28640,14 @@
       "awayCode": "eng.1:349",
       "homeName": "Tottenham Hotspur",
       "awayName": "AFC Bournemouth",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        43,
+        42,
         27,
-        30
+        31
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28963,11 +28963,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        27,
+        26,
         25,
-        48
+        49
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28995,11 +28995,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        18,
+        17,
         23,
-        59
+        60
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29283,11 +29283,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        29,
+        28,
         25,
-        46
+        47
       ],
-      "capturedAt": "2026-12-22T22:57:18.920Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30339,11 +30339,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        51,
-        27,
-        22
+        50,
+        26,
+        24
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32163,11 +32163,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        56,
+        55,
         20,
-        24
+        25
       ],
-      "capturedAt": "2026-12-23T10:11:19.983Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -34019,11 +34019,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        86,
-        8,
-        6
+        84,
+        9,
+        7
       ],
-      "capturedAt": "2026-12-20T14:19:54.791Z",
+      "capturedAt": "2026-12-23T17:20:16.450Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-23T10:11:19.991Z"
+  "updatedAt": "2026-12-23T17:20:16.467Z"
 }
