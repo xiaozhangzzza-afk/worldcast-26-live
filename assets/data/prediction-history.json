@@ -28803,11 +28803,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        14,
+        13,
         20,
-        66
+        67
       ],
-      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29571,11 +29571,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        67,
-        17,
-        16
+        65,
+        18,
+        17
       ],
-      "capturedAt": "2026-12-23T22:00:01.390Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29700,10 +29700,10 @@
       "alternativeScore": "1–2",
       "probabilities": [
         9,
-        14,
-        77
+        13,
+        78
       ],
-      "capturedAt": "2026-12-22T18:03:07.968Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30404,10 +30404,10 @@
       "alternativeScore": "2–1",
       "probabilities": [
         40,
-        28,
-        32
+        29,
+        31
       ],
-      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30880,14 +30880,14 @@
       "awayCode": "ita.1:110",
       "homeName": "Lazio",
       "awayName": "Internazionale",
-      "predictedScore": "1–2",
-      "alternativeScore": "0–1",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        31,
+        33,
         25,
-        44
+        42
       ],
-      "capturedAt": "2026-12-24T09:07:18.883Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32067,11 +32067,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        38,
+        37,
         26,
-        36
+        37
       ],
-      "capturedAt": "2026-12-23T10:11:19.983Z",
+      "capturedAt": "2026-12-24T16:26:16.518Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-24T09:07:18.896Z"
+  "updatedAt": "2026-12-24T16:26:16.525Z"
 }
