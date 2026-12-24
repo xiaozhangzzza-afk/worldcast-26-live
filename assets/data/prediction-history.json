@@ -28548,10 +28548,10 @@
       "alternativeScore": "1–0",
       "probabilities": [
         51,
-        27,
-        22
+        28,
+        21
       ],
-      "capturedAt": "2026-12-23T17:20:16.450Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28707,11 +28707,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        25,
+        26,
         23,
-        52
+        51
       ],
-      "capturedAt": "2026-12-23T22:00:01.390Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28803,11 +28803,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        15,
+        14,
         20,
-        65
+        66
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30243,11 +30243,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        25,
+        24,
         23,
-        52
+        53
       ],
-      "capturedAt": "2026-12-22T11:19:07.236Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30400,16 +30400,16 @@
       "awayCode": "ita.1:4007",
       "homeName": "Genoa",
       "awayName": "Monza",
-      "predictedScore": "1–1",
+      "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        38.54,
-        24.91,
-        36.55
+        40,
+        28,
+        32
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         24.32,
@@ -30432,16 +30432,16 @@
       "awayCode": "ita.1:104",
       "homeName": "Venezia",
       "awayName": "AS Roma",
-      "predictedScore": "0–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "0–2",
+      "alternativeScore": "1–2",
       "probabilities": [
-        24.14,
-        26.36,
-        49.5
+        19,
+        22,
+        59
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         14.28,
@@ -30592,16 +30592,16 @@
       "awayCode": "ita.1:109",
       "homeName": "AC Milan",
       "awayName": "Fiorentina",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        67.93,
-        17.95,
-        14.12
+        52,
+        25,
+        23
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         48.08,
@@ -30656,16 +30656,16 @@
       "awayCode": "ita.1:239",
       "homeName": "Juventus",
       "awayName": "Torino",
-      "predictedScore": "2–1",
-      "alternativeScore": "2–0",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        72.6,
-        15.55,
-        11.85
+        63,
+        22,
+        15
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         52.79,
@@ -30688,16 +30688,16 @@
       "awayCode": "ita.1:107",
       "homeName": "Frosinone",
       "awayName": "Bologna",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–2",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        36.26,
-        21.33,
-        42.41
+        40,
+        25,
+        35
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         23.23,
@@ -30720,16 +30720,16 @@
       "awayCode": "ita.1:115",
       "homeName": "Lecce",
       "awayName": "Parma",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        35.99,
-        25.74,
-        38.27
+        46,
+        28,
+        26
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         22.41,
@@ -30752,16 +30752,16 @@
       "awayCode": "ita.1:2572",
       "homeName": "Atalanta",
       "awayName": "Como",
-      "predictedScore": "1–1",
-      "alternativeScore": "2–1",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        55.01,
-        22.12,
-        22.87
+        30,
+        25,
+        45
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         36.91,
@@ -30880,16 +30880,16 @@
       "awayCode": "ita.1:110",
       "homeName": "Lazio",
       "awayName": "Internazionale",
-      "predictedScore": "2–1",
-      "alternativeScore": "2–2",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        54.7,
-        17.88,
-        27.42
+        30,
+        25,
+        45
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         37.82,
@@ -30944,16 +30944,16 @@
       "awayCode": "ita.1:118",
       "homeName": "Sassuolo",
       "awayName": "Udinese",
-      "predictedScore": "1–1",
+      "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        42.1,
-        23.48,
-        34.42
+        41,
+        27,
+        32
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         27.11,
@@ -30976,16 +30976,16 @@
       "awayCode": "ita.1:2925",
       "homeName": "Napoli",
       "awayName": "Cagliari",
-      "predictedScore": "1–0",
-      "alternativeScore": "1–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        54.07,
-        26.73,
-        19.2
+        66,
+        20,
+        14
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         35.08,
@@ -31299,11 +31299,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        51,
+        50,
         21,
-        28
+        29
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31844,10 +31844,10 @@
       "alternativeScore": "1–2",
       "probabilities": [
         11,
-        16,
-        73
+        15,
+        74
       ],
-      "capturedAt": "2026-12-21T23:17:41.615Z",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32321,15 +32321,15 @@
       "homeName": "Marseille",
       "awayName": "Lille",
       "predictedScore": "1–0",
-      "alternativeScore": "0–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        50.19,
-        28.62,
-        21.19
+        41,
+        28,
+        31
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         31.94,
@@ -32769,15 +32769,15 @@
       "homeName": "Angers",
       "awayName": "Paris Saint-Germain",
       "predictedScore": "0–2",
-      "alternativeScore": "0–3",
+      "alternativeScore": "1–2",
       "probabilities": [
-        9.14,
-        15.13,
-        75.73
+        8,
+        12,
+        80
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         5.2,
@@ -32896,16 +32896,16 @@
       "awayCode": "fra.1:170",
       "homeName": "AJ Auxerre",
       "awayName": "Troyes",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        36.87,
-        27.07,
-        36.06
+        37,
+        26,
+        37
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         22.84,
@@ -32928,16 +32928,16 @@
       "awayCode": "fra.1:3236",
       "homeName": "Nice",
       "awayName": "Le Havre AC",
-      "predictedScore": "2–1",
-      "alternativeScore": "3–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        69.63,
-        15.82,
-        14.55
+        61,
+        22,
+        17
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         50.36,
@@ -32961,15 +32961,15 @@
       "homeName": "Stade Rennais",
       "awayName": "Lens",
       "predictedScore": "2–1",
-      "alternativeScore": "2–2",
+      "alternativeScore": "1–0",
       "probabilities": [
-        53.1,
-        19,
-        27.9
+        44,
+        25,
+        31
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         36.3,
@@ -32992,16 +32992,16 @@
       "awayCode": "fra.1:2697",
       "homeName": "Strasbourg",
       "awayName": "Le Mans",
-      "predictedScore": "1–1",
+      "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        43.47,
-        25.7,
-        30.83
+        55,
+        24,
+        21
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         27.71,
@@ -33120,16 +33120,16 @@
       "awayCode": "fra.1:179",
       "homeName": "Paris FC",
       "awayName": "Toulouse",
-      "predictedScore": "1–1",
+      "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        44.87,
-        26.04,
-        29.09
+        57,
+        22,
+        21
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         28.64,
@@ -33216,16 +33216,16 @@
       "awayCode": "fra.1:6997",
       "homeName": "AS Monaco",
       "awayName": "Brest",
-      "predictedScore": "1–1",
+      "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        49.41,
-        22.92,
-        27.67
+        58,
+        23,
+        19
       ],
-      "capturedAt": "2026-12-17T22:28:09.210Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         32.57,
@@ -33344,16 +33344,16 @@
       "awayCode": "fra.1:273",
       "homeName": "Lyon",
       "awayName": "Lorient",
-      "predictedScore": "0–1",
-      "alternativeScore": "0–0",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        29.45,
-        31.28,
-        39.27
+        52,
+        26,
+        22
       ],
-      "capturedAt": "2026-12-14T04:40:31.375Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         17.41,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-23T22:00:01.402Z"
+  "updatedAt": "2026-12-24T02:23:50.866Z"
 }
