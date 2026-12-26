@@ -28515,11 +28515,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        44,
+        47,
         27,
-        29
+        26
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28547,11 +28547,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50,
-        28,
+        49,
+        29,
         22
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28579,11 +28579,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        23,
+        22,
         26,
-        51
+        52
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28608,14 +28608,14 @@
       "awayCode": "eng.1:337",
       "homeName": "Ipswich Town",
       "awayName": "Brentford",
-      "predictedScore": "0–2",
-      "alternativeScore": "1–2",
+      "predictedScore": "1–2",
+      "alternativeScore": "0–1",
       "probabilities": [
         20,
-        22,
-        58
+        23,
+        57
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28675,11 +28675,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        16,
+        17,
         20,
-        64
+        63
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28707,11 +28707,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        26,
+        27,
         24,
-        50
+        49
       ],
-      "capturedAt": "2026-12-26T00:46:46.083Z",
+      "capturedAt": "2026-12-26T06:47:06.524Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-26T00:46:46.093Z"
+  "updatedAt": "2026-12-26T06:47:06.535Z"
 }
