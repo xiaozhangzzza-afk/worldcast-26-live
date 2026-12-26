@@ -28640,14 +28640,14 @@
       "awayCode": "eng.1:349",
       "homeName": "Tottenham Hotspur",
       "awayName": "AFC Bournemouth",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        42,
+        43,
         27,
-        31
+        30
       ],
-      "capturedAt": "2026-12-23T17:20:16.450Z",
+      "capturedAt": "2026-12-26T00:46:46.083Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -28708,10 +28708,10 @@
       "alternativeScore": "0–1",
       "probabilities": [
         26,
-        23,
-        51
+        24,
+        50
       ],
-      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "capturedAt": "2026-12-26T00:46:46.083Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39129,5 +39129,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-25T20:52:15.946Z"
+  "updatedAt": "2026-12-26T00:46:46.093Z"
 }
