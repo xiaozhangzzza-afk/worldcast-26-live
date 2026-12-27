@@ -28877,11 +28877,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        21,
-        27,
-        52
+        20,
+        26,
+        54
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29069,11 +29069,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        59,
-        22,
+        58,
+        23,
         19
       ],
-      "capturedAt": "2026-12-27T01:42:57.747Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29162,14 +29162,14 @@
       "awayCode": "eng.1:363",
       "homeName": "Ipswich Town",
       "awayName": "Chelsea",
-      "predictedScore": "1–2",
-      "alternativeScore": "0–1",
+      "predictedScore": "0–2",
+      "alternativeScore": "1–2",
       "probabilities": [
-        21,
+        20,
         22,
-        57
+        58
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29194,16 +29194,16 @@
       "awayCode": "eng.1:368",
       "homeName": "Leeds United",
       "awayName": "Everton",
-      "predictedScore": "2–0",
+      "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        67.81,
-        19.19,
-        13
+        50,
+        27,
+        23
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         47.44,
@@ -29259,15 +29259,15 @@
       "homeName": "Brighton & Hove Albion",
       "awayName": "Manchester United",
       "predictedScore": "2–0",
-      "alternativeScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        72.8,
-        16.62,
-        10.58
+        59,
+        22,
+        19
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         52.34,
@@ -29389,13 +29389,13 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        72.79,
-        16.04,
-        11.17
+        79,
+        13,
+        8
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         52.66,
@@ -29418,16 +29418,16 @@
       "awayCode": "eng.1:384",
       "homeName": "Brentford",
       "awayName": "Crystal Palace",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        58.38,
-        20.06,
-        21.56
+        59,
+        22,
+        19
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         40.05,
@@ -29450,16 +29450,16 @@
       "awayCode": "eng.1:388",
       "homeName": "Liverpool",
       "awayName": "Coventry City",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        59.65,
-        20.91,
-        19.44
+        75,
+        15,
+        10
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         40.73,
@@ -29482,16 +29482,16 @@
       "awayCode": "eng.1:370",
       "homeName": "Nottingham Forest",
       "awayName": "Fulham",
-      "predictedScore": "1–0",
-      "alternativeScore": "2–0",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        61.47,
-        21.58,
-        16.95
+        49,
+        27,
+        24
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         41.85,
@@ -29514,16 +29514,16 @@
       "awayCode": "eng.1:306",
       "homeName": "Sunderland",
       "awayName": "Hull City",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        30.38,
-        27.18,
-        42.44
+        47,
+        29,
+        24
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         18.38,
@@ -29642,16 +29642,16 @@
       "awayCode": "eng.1:362",
       "homeName": "AFC Bournemouth",
       "awayName": "Aston Villa",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        22.67,
-        22.94,
-        54.39
+        44,
+        25,
+        31
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
-      "modelVersion": "local-poisson-v1",
-      "basis": "completed regulation-time results + independent Poisson baseline",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
+      "modelVersion": "odds-rule-v1",
+      "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
         13.56,
@@ -30381,11 +30381,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50,
-        26,
+        49,
+        27,
         24
       ],
-      "capturedAt": "2026-12-23T17:20:16.450Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30925,11 +30925,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        33,
+        35,
         25,
-        42
+        40
       ],
-      "capturedAt": "2026-12-24T16:26:16.518Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -33005,11 +33005,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        44,
+        45,
         25,
-        31
+        30
       ],
-      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "capturedAt": "2026-12-27T14:53:12.280Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39171,5 +39171,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-27T07:49:02.062Z"
+  "updatedAt": "2026-12-27T14:53:12.292Z"
 }
