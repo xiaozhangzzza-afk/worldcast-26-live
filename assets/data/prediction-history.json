@@ -28914,7 +28914,13 @@
         4.86,
         19.69
       ],
-      "htftModel": "local-poisson-v1"
+      "htftModel": "local-poisson-v1",
+      "result": {
+        "homeScore": 0,
+        "awayScore": 5
+      },
+      "excludedReason": null,
+      "settledAt": "2026-12-30T00:37:10.977Z"
     },
     {
       "id": "401879186",
@@ -28946,7 +28952,13 @@
         4.47,
         23.84
       ],
-      "htftModel": "local-poisson-v1"
+      "htftModel": "local-poisson-v1",
+      "result": {
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      "excludedReason": null,
+      "settledAt": "2026-12-30T00:37:10.977Z"
     },
     {
       "id": "401879192",
@@ -28978,7 +28990,13 @@
         5.35,
         31.02
       ],
-      "htftModel": "local-poisson-v1"
+      "htftModel": "local-poisson-v1",
+      "result": {
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      "excludedReason": null,
+      "settledAt": "2026-12-30T00:37:10.977Z"
     },
     {
       "id": "401878730",
@@ -28995,20 +29013,20 @@
         23,
         55
       ],
-      "capturedAt": "2026-12-29T19:09:41.733Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        12.69,
-        4.8,
-        3.04,
-        6.99,
-        11.6,
-        15.47,
-        1.48,
-        4.8,
-        39.13
+        12.11,
+        4.72,
+        3.08,
+        6.72,
+        11.38,
+        15.64,
+        1.43,
+        4.72,
+        40.2
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29027,20 +29045,20 @@
         25,
         49
       ],
-      "capturedAt": "2026-12-29T19:09:41.733Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        37.7,
-        4.95,
-        1.65,
-        14.96,
-        11.41,
-        7.41,
-        3.11,
-        4.95,
-        13.86
+        36.74,
+        5.02,
+        1.71,
+        14.76,
+        11.52,
+        7.67,
+        3.09,
+        5.02,
+        14.47
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29056,23 +29074,23 @@
       "alternativeScore": "1–2",
       "probabilities": [
         15,
-        21,
-        64
+        22,
+        63
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        15.74,
-        5.11,
-        2.85,
-        8.39,
-        12.54,
-        14.48,
-        1.73,
-        5.11,
-        34.05
+        15.09,
+        5.06,
+        2.89,
+        8.1,
+        12.36,
+        14.7,
+        1.68,
+        5.06,
+        35.06
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29087,24 +29105,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        61,
-        21,
+        60,
+        22,
         18
       ],
-      "capturedAt": "2026-12-29T03:37:50.830Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        30.09,
-        5.27,
-        1.91,
-        13.58,
-        13.27,
-        9.58,
-        2.62,
-        5.27,
-        18.41
+        29.22,
+        5.3,
+        1.97,
+        13.32,
+        13.31,
+        9.86,
+        2.59,
+        5.3,
+        19.13
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29123,20 +29141,20 @@
         27,
         28
       ],
-      "capturedAt": "2026-12-29T19:09:41.733Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        36.32,
-        4.75,
-        1.31,
-        15.8,
-        13.91,
-        7.58,
-        2.56,
-        4.75,
-        13.02
+        35.46,
+        4.81,
+        1.35,
+        15.6,
+        14.04,
+        7.83,
+        2.54,
+        4.81,
+        13.56
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29151,24 +29169,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        37,
-        25,
+        38,
+        24,
         38
       ],
-      "capturedAt": "2026-12-29T19:09:41.733Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        39.25,
-        4.54,
-        1.18,
-        16.39,
-        13.29,
-        6.77,
-        2.64,
-        4.54,
-        11.4
+        38.39,
+        4.61,
+        1.22,
+        16.21,
+        13.44,
+        7.01,
+        2.62,
+        4.61,
+        11.89
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29187,20 +29205,20 @@
         22,
         58
       ],
-      "capturedAt": "2026-12-29T19:09:41.733Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        14.67,
-        4.99,
-        2.79,
-        8.04,
-        12.83,
-        14.95,
-        1.59,
-        4.99,
-        35.15
+        14.05,
+        4.93,
+        2.83,
+        7.75,
+        12.63,
+        15.16,
+        1.54,
+        4.93,
+        36.18
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29215,24 +29233,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50,
+        51,
         27,
-        23
+        22
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        47.29,
-        3.81,
-        0.8,
-        17.71,
-        11.64,
-        4.77,
-        2.65,
-        3.81,
-        7.52
+        54.52,
+        3.07,
+        0.53,
+        18.2,
+        9.8,
+        3.31,
+        2.54,
+        3.07,
+        4.96
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29283,20 +29301,20 @@
         23,
         21
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        44.22,
-        4.13,
-        0.95,
-        17.22,
-        12.19,
-        5.51,
-        2.7,
-        4.13,
-        8.95
+        45.13,
+        4.1,
+        0.96,
+        17.14,
+        11.67,
+        5.35,
+        2.79,
+        4.1,
+        8.76
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29411,20 +29429,20 @@
         13,
         8
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        51.56,
-        3.6,
-        0.79,
-        17.3,
-        9.56,
-        4.06,
-        2.96,
-        3.6,
-        6.57
+        50.66,
+        3.69,
+        0.83,
+        17.25,
+        9.77,
+        4.24,
+        2.97,
+        3.69,
+        6.9
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29443,20 +29461,20 @@
         22,
         20
       ],
-      "capturedAt": "2026-12-29T11:40:24.869Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        37.7,
-        4.95,
-        1.65,
-        14.96,
-        11.41,
-        7.41,
-        3.11,
-        4.95,
-        13.86
+        36.74,
+        5.02,
+        1.71,
+        14.76,
+        11.52,
+        7.67,
+        3.09,
+        5.02,
+        14.47
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29475,20 +29493,20 @@
         15,
         9
       ],
-      "capturedAt": "2026-12-28T21:03:46.050Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        45.4,
-        4.21,
-        1.07,
-        16.71,
-        10.87,
-        5.39,
+        44.48,
+        4.29,
+        1.12,
+        16.59,
+        11.05,
+        5.61,
         3,
-        4.21,
-        9.14
+        4.29,
+        9.57
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29507,20 +29525,20 @@
         27,
         24
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        41.71,
-        4.3,
-        1.02,
-        16.98,
-        13.04,
-        6.09,
-        2.61,
-        4.3,
-        9.95
+        40.86,
+        4.37,
+        1.06,
+        16.83,
+        13.21,
+        6.31,
+        2.6,
+        4.37,
+        10.39
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29535,24 +29553,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        45,
+        47,
         29,
-        26
+        24
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        18.28,
-        4.97,
-        1.93,
-        10.45,
-        17.22,
-        13.83,
-        1.49,
-        4.97,
-        26.86
+        22.88,
+        5.26,
+        2.05,
+        11.76,
+        15.17,
+        12.02,
+        2.01,
+        5.26,
+        23.59
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29667,20 +29685,20 @@
         26,
         31
       ],
-      "capturedAt": "2026-12-28T21:03:46.050Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        13.46,
-        4.84,
-        2.7,
-        7.63,
-        13.21,
-        15.5,
-        1.42,
-        4.84,
-        36.4
+        12.89,
+        4.77,
+        2.74,
+        7.36,
+        12.99,
+        15.7,
+        1.37,
+        4.77,
+        37.41
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29987,20 +30005,20 @@
         24,
         25
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        21.31,
-        5.43,
-        2.67,
-        10.4,
-        12.49,
-        12.46,
-        2.27,
-        5.43,
-        27.54
+        20.54,
+        5.41,
+        2.73,
+        10.1,
+        12.4,
+        12.72,
+        2.21,
+        5.41,
+        28.48
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30047,11 +30065,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        29,
+        28,
         26,
-        45
+        46
       ],
-      "capturedAt": "2026-12-20T21:56:10.931Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30204,27 +30222,27 @@
       "awayCode": "eng.1:367",
       "homeName": "Manchester City",
       "awayName": "Tottenham Hotspur",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        59,
+        57,
         21,
-        20
+        22
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        29.38,
-        4.97,
-        1.47,
-        14.41,
-        16.2,
-        9.63,
-        2.13,
-        4.97,
-        16.84
+        26.8,
+        4.91,
+        1.43,
+        13.96,
+        17.73,
+        10.42,
+        1.87,
+        4.91,
+        17.97
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30527,24 +30545,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        39.65,
-        24.1,
-        36.25
+        38.5,
+        24.09,
+        37.41
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        25.25,
-        5.41,
-        2.26,
-        11.99,
-        13.28,
-        11.17,
-        2.41,
-        5.41,
-        22.82
+        24.43,
+        5.42,
+        2.32,
+        11.71,
+        13.25,
+        11.44,
+        2.37,
+        5.42,
+        23.64
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30559,24 +30577,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–0",
       "probabilities": [
-        64.83,
-        21.61,
-        13.56
+        65.75,
+        20.99,
+        13.26
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        44.29,
-        3.75,
-        0.69,
-        18.31,
-        14.11,
-        5.15,
-        2.23,
-        3.75,
-        7.72
+        45.19,
+        3.74,
+        0.7,
+        18.25,
+        13.51,
+        5,
+        2.31,
+        3.74,
+        7.56
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30588,27 +30606,27 @@
       "awayCode": "eng.1:362",
       "homeName": "Everton",
       "awayName": "Aston Villa",
-      "predictedScore": "1–2",
-      "alternativeScore": "1–1",
+      "predictedScore": "0–2",
+      "alternativeScore": "0–1",
       "probabilities": [
-        20.54,
-        20.81,
-        58.65
+        16.61,
+        20.62,
+        62.77
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        12.3,
-        4.75,
-        3.1,
-        6.78,
-        11.3,
-        15.54,
-        1.46,
-        4.75,
-        40.02
+        9.72,
+        4.29,
+        2.8,
+        5.83,
+        12.04,
+        16.83,
+        1.06,
+        4.29,
+        43.14
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30621,26 +30639,26 @@
       "homeName": "Nottingham Forest",
       "awayName": "Hull City",
       "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        34.89,
-        27.04,
-        38.07
+        42.02,
+        25.08,
+        32.9
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        21.49,
-        5.09,
-        1.85,
-        11.67,
-        16.85,
-        12.53,
-        1.73,
-        5.09,
-        23.7
+        26.77,
+        5.27,
+        1.92,
+        12.95,
+        14.54,
+        10.64,
+        2.29,
+        5.27,
+        20.35
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30685,26 +30703,26 @@
       "homeName": "Sunderland",
       "awayName": "Liverpool",
       "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "alternativeScore": "0–1",
       "probabilities": [
-        36.69,
-        27.38,
-        35.93
+        35.69,
+        27.34,
+        36.97
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.68,
+        22,
         5.06,
-        1.73,
-        12.25,
-        17.26,
-        12.04,
-        1.76,
+        1.77,
+        11.96,
+        17.22,
+        12.31,
+        1.72,
         5.06,
-        22.16
+        22.9
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30847,24 +30865,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–1",
       "probabilities": [
-        50.09,
-        20.29,
-        29.62
+        48.76,
+        20.43,
+        30.81
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        33.68,
-        5.39,
-        2.49,
-        12.82,
-        9.51,
-        8.51,
-        3.59,
-        5.39,
-        18.62
+        32.63,
+        5.44,
+        2.58,
+        12.57,
+        9.56,
+        8.79,
+        3.55,
+        5.44,
+        19.44
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30879,24 +30897,24 @@
       "predictedScore": "0–1",
       "alternativeScore": "1–1",
       "probabilities": [
-        25.92,
-        28.44,
-        45.64
+        23.77,
+        27.27,
+        48.96
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        15.3,
-        4.61,
-        1.74,
-        9.49,
-        19.23,
-        15.13,
-        1.13,
-        4.61,
-        28.76
+        13.97,
+        4.57,
+        1.89,
+        8.7,
+        18.13,
+        15.75,
+        1.09,
+        4.57,
+        31.33
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30911,24 +30929,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        38.78,
-        24.72,
-        36.5
+        37.66,
+        24.7,
+        37.64
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        24.52,
+        23.73,
         5.36,
-        2.16,
-        11.99,
-        14.01,
-        11.43,
-        2.26,
+        2.22,
+        11.71,
+        13.98,
+        11.7,
+        2.22,
         5.36,
-        22.91
+        23.72
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30975,24 +30993,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        53.42,
-        23.36,
-        23.22
+        57.44,
+        22.39,
+        20.17
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        35.41,
-        4.87,
-        1.43,
-        15.39,
-        13.62,
-        7.89,
-        2.62,
-        4.87,
-        13.9
+        38.63,
+        4.63,
+        1.25,
+        16.12,
+        13.13,
+        6.98,
+        2.69,
+        4.63,
+        11.94
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31071,24 +31089,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–2",
       "probabilities": [
-        30.83,
-        23.69,
-        45.48
+        29.77,
+        23.51,
+        46.72
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        19.07,
-        5.31,
-        2.64,
-        9.77,
-        13.06,
-        13.31,
-        2,
-        5.31,
-        29.53
+        18.35,
+        5.28,
+        2.7,
+        9.47,
+        12.94,
+        13.56,
+        1.95,
+        5.28,
+        30.47
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32095,11 +32113,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        29,
+        30,
         24,
-        47
+        46
       ],
-      "capturedAt": "2026-12-25T20:52:15.935Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32479,24 +32497,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        40.11,
-        22.71,
-        37.18
+        43.12,
+        24.01,
+        32.87
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        25.8,
-        5.52,
-        2.58,
-        11.58,
-        11.68,
-        10.91,
-        2.73,
-        5.52,
-        23.68
+        27.76,
+        5.36,
+        2.08,
+        12.83,
+        13.29,
+        10.33,
+        2.54,
+        5.36,
+        20.45
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32735,24 +32753,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        50.14,
-        22.66,
-        27.2
+        48.96,
+        22.82,
+        28.22
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        33.16,
-        5.2,
-        1.86,
-        14.08,
-        12.26,
-        8.67,
-        2.9,
-        5.2,
-        16.67
+        32.26,
+        5.25,
+        1.93,
+        13.84,
+        12.32,
+        8.94,
+        2.86,
+        5.25,
+        17.35
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32767,24 +32785,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        51.65,
-        23.36,
-        24.99
+        43.79,
+        23.05,
+        33.16
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        34.11,
-        5.01,
-        1.58,
-        14.86,
-        13.34,
-        8.32,
-        2.68,
-        5.01,
-        15.09
+        28.39,
+        5.43,
+        2.27,
+        12.61,
+        12.2,
+        10.12,
+        2.77,
+        5.43,
+        20.78
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32799,24 +32817,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        47.66,
-        23.41,
-        28.93
+        46.5,
+        23.54,
+        29.96
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        31.17,
-        5.25,
-        1.9,
-        13.77,
-        12.91,
-        9.25,
-        2.72,
-        5.25,
-        17.78
+        30.29,
+        5.29,
+        1.96,
+        13.51,
+        12.96,
+        9.53,
+        2.69,
+        5.29,
+        18.48
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32829,26 +32847,26 @@
       "homeName": "Manchester City",
       "awayName": "Nottingham Forest",
       "predictedScore": "1–1",
-      "alternativeScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        50.68,
-        22.77,
-        26.55
+        48.72,
+        24.26,
+        27.02
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        33.53,
-        5.16,
-        1.79,
-        14.29,
-        12.45,
-        8.55,
-        2.86,
-        5.16,
-        16.21
+        31.78,
+        5.08,
+        1.63,
+        14.44,
+        14.09,
+        9,
+        2.51,
+        5.08,
+        16.39
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32863,24 +32881,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "1–0",
       "probabilities": [
-        70.64,
-        18.01,
-        11.35
+        69.72,
+        18.4,
+        11.88
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        50.06,
-        3.54,
-        0.69,
-        17.95,
-        10.93,
-        4.18,
-        2.63,
-        3.54,
-        6.48
+        49.2,
+        3.62,
+        0.73,
+        17.88,
+        11.16,
+        4.36,
+        2.64,
+        3.62,
+        6.79
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32991,24 +33009,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "2–0",
       "probabilities": [
-        68.5,
-        17.11,
-        14.39
+        67.43,
+        17.48,
+        15.09
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        48.91,
-        4.08,
-        1.14,
-        16.18,
-        8.94,
-        4.78,
-        3.42,
-        4.08,
-        8.47
+        47.91,
+        4.18,
+        1.19,
+        16.09,
+        9.12,
+        4.99,
+        3.43,
+        4.18,
+        8.91
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33087,11 +33105,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        37,
-        26,
+        36,
+        27,
         37
       ],
-      "capturedAt": "2026-12-24T02:23:50.856Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -33343,24 +33361,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "1–1",
       "probabilities": [
-        57.18,
-        23.98,
-        18.84
+        56.17,
+        24.27,
+        19.56
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        37.98,
-        4.37,
-        0.99,
-        16.92,
-        15.25,
-        6.88,
-        2.27,
-        4.37,
-        10.97
+        37.17,
+        4.43,
+        1.03,
+        16.74,
+        15.41,
+        7.11,
+        2.26,
+        4.43,
+        11.42
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33532,27 +33550,27 @@
       "awayCode": "eng.1:357",
       "homeName": "Tottenham Hotspur",
       "awayName": "Leeds United",
-      "predictedScore": "0–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "1–1",
+      "alternativeScore": "0–1",
       "probabilities": [
-        31.93,
-        30.58,
-        37.49
+        28.86,
+        28.06,
+        43.08
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        19.11,
-        4.59,
-        1.38,
-        11.6,
-        21.39,
-        13.26,
-        1.22,
-        4.59,
-        22.86
+        17.28,
+        4.81,
+        1.79,
+        10.26,
+        18.44,
+        14.25,
+        1.32,
+        4.81,
+        27.04
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33821,26 +33839,26 @@
       "homeName": "Brentford",
       "awayName": "Brighton & Hove Albion",
       "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "alternativeScore": "0–1",
       "probabilities": [
-        36.54,
-        28.38,
-        35.08
+        34.45,
+        27.94,
+        37.61
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.47,
-        4.92,
-        1.57,
-        12.46,
-        18.53,
-        12.05,
-        1.62,
-        4.92,
-        21.46
+        21.08,
+        4.98,
+        1.71,
+        11.77,
+        17.99,
+        12.65,
+        1.6,
+        4.98,
+        23.24
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33855,11 +33873,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        26,
-        24,
-        50
+        25,
+        23,
+        52
       ],
-      "capturedAt": "2026-12-28T21:03:46.050Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -33884,14 +33902,14 @@
       "awayCode": "uefa.champions:142",
       "homeName": "Galatasaray",
       "awayName": "Feyenoord Rotterdam",
-      "predictedScore": "2–0",
-      "alternativeScore": "2–1",
+      "predictedScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        59,
-        21,
-        20
+        56,
+        22,
+        22
       ],
-      "capturedAt": "2026-12-27T01:42:57.747Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -34243,20 +34261,20 @@
         18,
         68
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
       "htft": [
-        22.29,
-        5.54,
-        3.24,
-        9.87,
-        10.09,
-        11.8,
-        2.76,
-        5.54,
-        28.87
+        21.65,
+        5.5,
+        2.97,
+        10.08,
+        11.19,
+        12.18,
+        2.5,
+        5.5,
+        28.43
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -34396,14 +34414,14 @@
       "awayCode": "uefa.champions:148",
       "homeName": "Viking FK",
       "awayName": "PSV Eindhoven",
-      "predictedScore": "1–2",
-      "alternativeScore": "0–1",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        34,
+        35,
         23,
-        43
+        42
       ],
-      "capturedAt": "2026-12-11T16:56:35.899Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -34812,14 +34830,14 @@
       "awayCode": "uefa.europa:176",
       "homeName": "Celtic",
       "awayName": "Marseille",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "1–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        43,
+        42,
         26,
-        31
+        32
       ],
-      "capturedAt": "2026-12-19T06:56:26.147Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": true,
@@ -35293,26 +35311,26 @@
       "homeName": "Fulham",
       "awayName": "Aston Villa",
       "predictedScore": "0–2",
-      "alternativeScore": "0–1",
+      "alternativeScore": "1–2",
       "probabilities": [
-        16.42,
-        20.25,
-        63.33
+        15.66,
+        19.8,
+        64.54
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        9.62,
-        4.28,
-        2.86,
-        5.73,
-        11.69,
-        16.77,
-        1.08,
-        4.28,
-        43.69
+        9.15,
+        4.2,
+        2.88,
+        5.48,
+        11.41,
+        16.89,
+        1.03,
+        4.2,
+        44.76
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35325,26 +35343,26 @@
       "homeName": "Ipswich Town",
       "awayName": "Hull City",
       "predictedScore": "0–1",
-      "alternativeScore": "0–2",
+      "alternativeScore": "1–1",
       "probabilities": [
-        17.06,
-        24.02,
-        58.92
+        21.09,
+        23.9,
+        55.01
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        9.83,
-        4.13,
-        2.14,
-        6.39,
-        15.76,
-        17.55,
-        0.84,
-        4.13,
-        39.23
+        12.45,
+        4.63,
+        2.42,
+        7.46,
+        14.65,
+        16.16,
+        1.19,
+        4.63,
+        36.41
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35421,26 +35439,26 @@
       "homeName": "Arsenal",
       "awayName": "Newcastle United",
       "predictedScore": "1–1",
-      "alternativeScore": "2–1",
+      "alternativeScore": "1–2",
       "probabilities": [
-        38.28,
-        23.81,
-        37.91
+        37.13,
+        23.77,
+        39.1
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        24.31,
+        23.49,
         5.44,
-        2.4,
-        11.56,
-        12.93,
-        11.47,
-        2.41,
+        2.46,
+        11.27,
+        12.88,
+        11.74,
+        2.37,
         5.44,
-        24.04
+        24.91
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35644,27 +35662,27 @@
       "awayCode": "eng.1:382",
       "homeName": "Brighton & Hove Albion",
       "awayName": "Manchester City",
-      "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "1–0",
+      "alternativeScore": "1–1",
       "probabilities": [
-        55.24,
-        23.32,
-        21.44
+        53.96,
+        24.51,
+        21.53
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        36.75,
-        4.71,
-        1.27,
-        15.93,
-        13.9,
-        7.45,
-        2.56,
-        4.71,
-        12.72
+        35.51,
+        4.62,
+        1.17,
+        16.14,
+        15.26,
+        7.67,
+        2.32,
+        4.62,
+        12.69
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35711,24 +35729,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        42.32,
-        25.61,
-        32.07
+        39.59,
+        25.33,
+        35.08
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        26.92,
-        5.19,
-        1.79,
-        13.22,
-        15.22,
-        10.57,
-        2.2,
-        5.19,
-        19.7
+        25.03,
+        5.28,
+        1.99,
+        12.4,
+        14.76,
+        11.25,
+        2.18,
+        5.28,
+        21.83
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35740,27 +35758,27 @@
       "awayCode": "eng.1:337",
       "homeName": "Everton",
       "awayName": "Brentford",
-      "predictedScore": "1–1",
-      "alternativeScore": "0–1",
+      "predictedScore": "0–1",
+      "alternativeScore": "1–1",
       "probabilities": [
-        26.16,
-        24.06,
-        49.78
+        21.48,
+        24.48,
+        54.04
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        15.82,
-        5.04,
-        2.55,
-        8.75,
-        13.97,
-        14.66,
-        1.59,
-        5.04,
-        32.58
+        12.66,
+        4.62,
+        2.32,
+        7.65,
+        15.24,
+        16.15,
+        1.17,
+        4.62,
+        35.57
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35775,24 +35793,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        52.81,
-        24.15,
-        23.04
+        51.73,
+        24.38,
+        23.89
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        34.74,
-        4.8,
-        1.33,
-        15.6,
-        14.56,
-        8,
-        2.45,
-        4.8,
-        13.72
+        33.93,
+        4.85,
+        1.37,
+        15.38,
+        14.67,
+        8.25,
+        2.43,
+        4.85,
+        14.27
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35807,24 +35825,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–1",
       "probabilities": [
-        58.8,
-        20.83,
-        20.37
+        57.66,
+        21.11,
+        21.23
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        40.1,
-        4.74,
-        1.44,
-        15.6,
-        11.36,
-        6.74,
-        3.09,
-        4.74,
-        12.19
+        39.17,
+        4.81,
+        1.5,
+        15.42,
+        11.49,
+        6.99,
+        3.07,
+        4.81,
+        12.74
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35967,24 +35985,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        38.57,
-        25.1,
-        36.33
+        37.48,
+        25.07,
+        37.45
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        24.31,
+        23.55,
         5.32,
-        2.09,
-        12.07,
-        14.46,
-        11.5,
-        2.19,
+        2.15,
+        11.78,
+        14.42,
+        11.78,
+        2.15,
         5.32,
-        22.74
+        23.53
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -36509,26 +36527,26 @@
       "homeName": "Leeds United",
       "awayName": "Chelsea",
       "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "alternativeScore": "2–0",
       "probabilities": [
-        60.32,
-        20.96,
-        18.72
+        66.63,
+        18.06,
+        15.31
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        41.2,
-        4.55,
-        1.25,
-        16.19,
-        11.87,
-        6.39,
-        2.92,
-        4.55,
-        11.08
+        47.05,
+        4.2,
+        1.16,
+        16.29,
+        9.66,
+        5.13,
+        3.29,
+        4.2,
+        9.02
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -36861,26 +36879,26 @@
       "homeName": "Manchester City",
       "awayName": "Sporting CP",
       "predictedScore": "1–1",
-      "alternativeScore": "2–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        42.68,
-        24.42,
-        32.9
+        42.18,
+        25.64,
+        32.18
       ],
-      "capturedAt": "2026-12-26T22:19:50.831Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": true,
       "htft": [
-        27.35,
-        5.33,
-        2.02,
-        12.88,
-        13.77,
-        10.46,
-        2.44,
-        5.33,
-        20.42
+        26.81,
+        5.19,
+        1.79,
+        13.19,
+        15.25,
+        10.61,
+        2.19,
+        5.19,
+        19.78
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -37757,26 +37775,26 @@
       "homeName": "Liverpool",
       "awayName": "Everton",
       "predictedScore": "1–0",
-      "alternativeScore": "1–1",
+      "alternativeScore": "2–0",
       "probabilities": [
-        57.24,
-        22.79,
-        19.97
+        58.76,
+        23.57,
+        17.67
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        38.36,
-        4.59,
-        1.19,
-        16.29,
-        13.62,
-        6.99,
-        2.59,
-        4.59,
-        11.78
+        39.24,
+        4.25,
+        0.93,
+        17.24,
+        15.07,
+        6.51,
+        2.27,
+        4.25,
+        10.24
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -37919,24 +37937,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "3–0",
       "probabilities": [
-        80.75,
-        12.78,
-        6.47
+        80,
+        13.18,
+        6.82
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        60.59,
-        2.58,
-        0.43,
-        17.57,
-        7.63,
-        2.42,
-        2.58,
-        2.58,
-        3.62
+        59.76,
+        2.66,
+        0.45,
+        17.63,
+        7.86,
+        2.55,
+        2.61,
+        2.66,
+        3.82
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -37949,26 +37967,26 @@
       "homeName": "Newcastle United",
       "awayName": "Brighton & Hove Albion",
       "predictedScore": "1–1",
-      "alternativeScore": "1–0",
+      "alternativeScore": "0–1",
       "probabilities": [
-        38.08,
-        27.96,
-        33.96
+        35.94,
+        27.59,
+        36.47
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.57,
-        4.97,
-        1.58,
-        12.79,
-        18.02,
-        11.64,
+        22.14,
+        5.03,
         1.72,
-        4.97,
-        20.74
+        12.1,
+        17.53,
+        12.24,
+        1.7,
+        5.03,
+        22.51
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38015,24 +38033,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        44.8,
-        23.03,
-        32.17
+        43.6,
+        23.1,
+        33.3
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        29.16,
-        5.4,
-        2.2,
-        12.85,
-        12.22,
-        9.89,
-        2.79,
-        5.4,
-        20.09
+        28.27,
+        5.43,
+        2.27,
+        12.58,
+        12.24,
+        10.16,
+        2.75,
+        5.43,
+        20.87
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38204,27 +38222,27 @@
       "awayCode": "eng.1:370",
       "homeName": "AFC Bournemouth",
       "awayName": "Fulham",
-      "predictedScore": "1–0",
-      "alternativeScore": "1–1",
+      "predictedScore": "1–1",
+      "alternativeScore": "1–0",
       "probabilities": [
-        52.09,
-        24.75,
-        23.16
+        51.04,
+        24.97,
+        23.99
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        34.1,
-        4.76,
-        1.28,
-        15.66,
-        15.23,
-        8.13,
-        2.33,
-        4.76,
-        13.75
+        33.28,
+        4.81,
+        1.32,
+        15.44,
+        15.35,
+        8.39,
+        2.31,
+        4.81,
+        14.29
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38239,24 +38257,24 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–2",
       "probabilities": [
-        18.18,
-        20.89,
-        60.93
+        13.43,
+        17.09,
+        69.48
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        10.73,
-        4.48,
-        2.89,
-        6.25,
-        11.92,
-        16.35,
-        1.2,
-        4.48,
-        41.7
+        7.85,
+        3.94,
+        3.26,
+        4.57,
+        9.22,
+        16.57,
+        1.02,
+        3.94,
+        49.63
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38271,24 +38289,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        55.43,
-        21.99,
-        22.58
+        47.5,
+        22.13,
+        30.37
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        37.24,
-        4.9,
-        1.53,
-        15.25,
-        12.2,
-        7.48,
-        2.92,
-        4.9,
-        13.58
+        31.32,
+        5.38,
+        2.22,
+        13.12,
+        11.37,
+        9.23,
+        3.05,
+        5.38,
+        18.93
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38303,24 +38321,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "1–1",
       "probabilities": [
-        48.32,
-        27.8,
-        23.88
+        49.6,
+        27.05,
+        23.35
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        30.77,
-        4.53,
-        1.06,
-        15.74,
-        18.74,
-        8.81,
-        1.81,
-        4.53,
-        14.01
+        31.83,
+        4.56,
+        1.08,
+        15.86,
+        17.92,
+        8.55,
+        1.92,
+        4.56,
+        13.72
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38460,27 +38478,27 @@
       "awayCode": "eng.1:359",
       "homeName": "Manchester City",
       "awayName": "Arsenal",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "predictedScore": "1–1",
+      "alternativeScore": "2–1",
       "probabilities": [
-        49.21,
-        21.38,
-        29.41
+        47.38,
+        22.7,
+        29.92
       ],
-      "capturedAt": "2026-12-27T23:04:26.122Z",
+      "capturedAt": "2026-12-30T00:37:10.977Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        32.76,
-        5.37,
-        2.27,
-        13.18,
-        10.65,
-        8.8,
-        3.26,
-        5.37,
-        18.34
+        31.11,
+        5.34,
+        2.08,
+        13.37,
+        12.03,
+        9.29,
+        2.9,
+        5.34,
+        18.54
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39189,5 +39207,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-29T19:09:41.743Z"
+  "updatedAt": "2026-12-30T00:37:10.985Z"
 }
