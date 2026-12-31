@@ -29339,11 +29339,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        54,
+        52,
         23,
-        23
+        25
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29467,11 +29467,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        80,
-        13,
+        81,
+        12,
         7
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30171,11 +30171,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        87,
-        9,
+        88,
+        8,
         4
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30587,11 +30587,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        63,
+        62,
         21,
-        16
+        17
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30683,11 +30683,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        58,
+        59,
         24,
-        18
+        17
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30907,11 +30907,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
+        23,
         24,
-        25,
-        51
+        53
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31035,11 +31035,11 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        31,
+        30,
         26,
-        43
+        44
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31195,11 +31195,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        39,
+        40,
         30,
-        31
+        30
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31643,11 +31643,11 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        40,
-        27,
+        41,
+        26,
         33
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31740,10 +31740,10 @@
       "alternativeScore": "2–1",
       "probabilities": [
         59,
-        21,
-        20
+        22,
+        19
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32059,11 +32059,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        49,
+        50,
         27,
-        24
+        23
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2026-12-31T08:53:15.279Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -39249,5 +39249,5 @@
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2026-12-31T01:53:25.755Z"
+  "updatedAt": "2026-12-31T08:53:15.286Z"
 }
