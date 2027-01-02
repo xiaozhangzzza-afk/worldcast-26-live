@@ -29332,7 +29332,13 @@
         4.75,
         17.37
       ],
-      "htftModel": "local-poisson-v1"
+      "htftModel": "local-poisson-v1",
+      "result": {
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      "excludedReason": null,
+      "settledAt": "2027-01-02T14:07:02.650Z"
     },
     {
       "id": "401878728",
@@ -29473,11 +29479,11 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        83,
-        12,
-        5
+        81,
+        13,
+        6
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29601,11 +29607,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        47,
-        31,
-        22
+        49,
+        30,
+        21
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29666,10 +29672,10 @@
       "alternativeScore": "2–1",
       "probabilities": [
         34,
-        26,
-        40
+        27,
+        39
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29697,24 +29703,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        67,
+        68,
         17,
-        16
+        15
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        47.05,
-        4.44,
-        1.56,
-        14.95,
-        7.94,
-        5.29,
+        47.23,
+        4.42,
+        1.55,
+        14.97,
+        7.92,
+        5.25,
         3.96,
-        4.44,
-        10.37
+        4.42,
+        10.28
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29729,11 +29735,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        43,
-        26,
-        31
+        44,
+        27,
+        29
       ],
-      "capturedAt": "2027-01-02T00:17:49.941Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29793,24 +29799,24 @@
       "predictedScore": "1–2",
       "alternativeScore": "0–1",
       "probabilities": [
-        23,
-        26,
-        51
+        24,
+        27,
+        49
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        19.21,
-        5.17,
-        2.21,
-        10.39,
-        15.25,
-        13.41,
-        1.75,
-        5.17,
-        27.44
+        19.33,
+        5.18,
+        2.2,
+        10.44,
+        15.27,
+        13.37,
+        1.76,
+        5.18,
+        27.27
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -29825,11 +29831,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
-        7,
+        8,
         12,
-        81
+        80
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29857,11 +29863,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50,
-        25,
-        25
+        46,
+        26,
+        28
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29886,14 +29892,14 @@
       "awayCode": "fra.1:172",
       "homeName": "Lorient",
       "awayName": "AJ Auxerre",
-      "predictedScore": "2–1",
-      "alternativeScore": "1–0",
+      "predictedScore": "2–0",
+      "alternativeScore": "2–1",
       "probabilities": [
-        56,
+        58,
         25,
-        19
+        17
       ],
-      "capturedAt": "2027-01-02T06:49:01.418Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -29989,20 +29995,20 @@
         14,
         10
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        53.59,
-        3.81,
-        1.19,
+        53.78,
+        3.79,
+        1.18,
         15.32,
-        6.83,
-        3.99,
-        3.95,
-        3.81,
-        7.51
+        6.8,
+        3.96,
+        3.94,
+        3.79,
+        7.44
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30049,11 +30055,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        54,
-        23,
+        53,
+        24,
         23
       ],
-      "capturedAt": "2027-01-02T00:17:49.941Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30085,20 +30091,20 @@
         15,
         10
       ],
-      "capturedAt": "2026-12-31T16:56:29.564Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        42.6,
-        3.69,
-        0.64,
-        18.56,
-        15.64,
-        5.35,
+        42.74,
+        3.68,
+        0.63,
+        18.58,
+        15.6,
+        5.31,
         2.02,
-        3.69,
-        7.81
+        3.68,
+        7.76
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30117,20 +30123,20 @@
         26,
         45
       ],
-      "capturedAt": "2026-12-31T16:56:29.564Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        15.7,
-        5.17,
+        15.82,
+        5.18,
         3.6,
-        7.6,
-        9.65,
-        13.81,
-        2.11,
-        5.17,
-        37.19
+        7.65,
+        9.67,
+        13.78,
+        2.12,
+        5.18,
+        37
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30309,20 +30315,20 @@
         20,
         67
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        18.99,
+        19.09,
         5.04,
-        1.98,
-        10.64,
-        16.73,
-        13.54,
+        1.97,
+        10.68,
+        16.75,
+        13.49,
         1.59,
         5.04,
-        26.45
+        26.35
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30405,20 +30411,20 @@
         28,
         48
       ],
-      "capturedAt": "2026-12-31T16:56:29.564Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        21.48,
+        21.6,
         5.34,
-        2.35,
-        10.9,
-        13.96,
-        12.51,
-        2.07,
+        2.34,
+        10.95,
+        13.97,
+        12.46,
+        2.08,
         5.34,
-        26.05
+        25.92
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30433,11 +30439,11 @@
       "predictedScore": "0–2",
       "alternativeScore": "1–2",
       "probabilities": [
+        19,
         20,
-        21,
-        59
+        61
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -30533,20 +30539,20 @@
         29,
         31
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        19.12,
-        5.21,
-        2.31,
-        10.23,
+        18.77,
+        5.19,
+        2.32,
+        10.1,
         14.76,
-        13.43,
-        1.8,
-        5.21,
-        27.93
+        13.56,
+        1.77,
+        5.19,
+        28.34
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30565,20 +30571,20 @@
         21,
         62
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        17.42,
-        4.91,
+        17.52,
+        4.92,
         1.94,
-        10.11,
-        17.33,
-        14.19,
-        1.42,
-        4.91,
-        27.77
+        10.15,
+        17.35,
+        14.15,
+        1.43,
+        4.92,
+        27.62
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30725,20 +30731,20 @@
         24,
         23
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        51.89,
-        3.63,
-        0.84,
-        17.05,
-        9.15,
-        4.05,
+        52.04,
+        3.62,
+        0.83,
+        17.06,
+        9.11,
+        4.02,
         3.08,
-        3.63,
-        6.68
+        3.62,
+        6.62
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30789,20 +30795,20 @@
         22,
         15
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        53.76,
-        3.57,
-        0.88,
+        53.93,
+        3.55,
+        0.87,
         16.57,
-        8.1,
-        3.79,
+        8.07,
+        3.76,
         3.31,
-        3.57,
-        6.45
+        3.55,
+        6.39
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30821,20 +30827,20 @@
         25,
         34
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        23.86,
+        24,
         5.5,
-        2.66,
-        11.05,
-        11.91,
-        11.55,
-        2.55,
+        2.65,
+        11.1,
+        11.92,
+        11.5,
+        2.56,
         5.5,
-        25.42
+        25.27
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30853,20 +30859,20 @@
         28,
         25
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        27.7,
-        5.21,
-        1.8,
-        13.36,
-        14.83,
-        10.31,
+        27.84,
+        5.2,
+        1.79,
+        13.41,
+        14.82,
+        10.27,
         2.29,
-        5.21,
-        19.29
+        5.2,
+        19.18
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30885,20 +30891,20 @@
         25,
         45
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        40.08,
-        4.69,
-        1.38,
-        15.79,
-        11.71,
-        6.72,
+        40.23,
+        4.68,
+        1.37,
+        15.82,
+        11.69,
+        6.68,
         2.99,
-        4.69,
-        11.95
+        4.68,
+        11.86
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -30977,11 +30983,11 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        45,
-        26,
-        29
+        43,
+        27,
+        30
       ],
-      "capturedAt": "2027-01-02T00:17:49.941Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -31013,20 +31019,20 @@
         26,
         39
       ],
-      "capturedAt": "2027-01-01T18:48:45.844Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        37.72,
-        5.22,
-        2.54,
-        12.89,
-        8.03,
-        7.42,
+        37.92,
+        5.21,
+        2.52,
+        12.93,
+        8.02,
+        7.37,
         4.15,
-        5.22,
-        16.81
+        5.21,
+        16.67
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31077,20 +31083,20 @@
         28,
         31
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        29.12,
-        5.19,
-        1.77,
-        13.71,
-        14.45,
-        9.85,
-        2.39,
-        5.19,
-        18.33
+        29.26,
+        5.18,
+        1.76,
+        13.76,
+        14.44,
+        9.8,
+        2.4,
+        5.18,
+        18.22
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31109,20 +31115,20 @@
         20,
         13
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
       "htft": [
-        34.74,
-        3.84,
-        0.65,
-        17.78,
-        20.55,
-        7,
-        1.56,
-        3.84,
-        10.04
+        33.22,
+        4.03,
+        0.74,
+        17.19,
+        20.47,
+        7.59,
+        1.59,
+        4.03,
+        11.14
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31265,24 +31271,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–1",
       "probabilities": [
-        58.78,
-        19.22,
-        22
+        59,
+        19.17,
+        21.83
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        40.61,
-        4.92,
-        1.84,
-        14.51,
-        9.38,
-        6.74,
-        3.66,
-        4.92,
-        13.42
+        40.78,
+        4.91,
+        1.83,
+        14.54,
+        9.36,
+        6.69,
+        3.67,
+        4.91,
+        13.31
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31489,24 +31495,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        36.81,
-        25.18,
-        38.01
+        36.99,
+        25.19,
+        37.82
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.06,
+        23.19,
         5.31,
-        2.15,
-        11.64,
-        14.55,
-        11.95,
-        2.1,
+        2.14,
+        11.69,
+        14.56,
+        11.9,
+        2.11,
         5.31,
-        23.93
+        23.79
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31553,24 +31559,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "2–0",
       "probabilities": [
-        62.9,
-        21.56,
-        15.54
+        63.73,
+        21.26,
+        15.01
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        42.91,
-        4.08,
-        0.88,
-        17.52,
-        13.4,
-        5.68,
+        43.61,
+        4.02,
+        0.85,
+        17.64,
+        13.23,
+        5.51,
         2.47,
-        4.08,
-        8.98
+        4.02,
+        8.65
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31617,24 +31623,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        36.7,
-        26.67,
-        36.63
+        36.87,
+        26.68,
+        36.45
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.77,
-        5.15,
+        22.92,
+        5.14,
+        1.85,
+        12.1,
+        16.39,
+        11.99,
         1.86,
-        12.05,
-        16.38,
-        12.04,
-        1.86,
-        5.15,
-        22.74
+        5.14,
+        22.61
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31681,24 +31687,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        58.8,
-        21.58,
-        19.62
+        58.98,
+        21.53,
+        19.49
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        39.88,
-        4.62,
-        1.28,
-        16.08,
-        12.34,
-        6.71,
+        40.02,
+        4.61,
+        1.27,
+        16.11,
+        12.32,
+        6.67,
         2.84,
-        4.62,
-        11.63
+        4.61,
+        11.55
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31713,24 +31719,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        40.07,
-        27.33,
-        32.6
+        40.24,
+        27.32,
+        32.44
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        25.06,
+        25.16,
         5.02,
         1.59,
-        13.16,
-        17.28,
-        11.13,
+        13.21,
+        17.29,
+        11.08,
         1.86,
         5.02,
-        19.88
+        19.77
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31873,24 +31879,24 @@
       "predictedScore": "1–2",
       "alternativeScore": "1–1",
       "probabilities": [
-        25.73,
-        20.36,
-        53.91
+        25.91,
+        20.4,
+        53.69
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        15.88,
-        5.19,
-        3.5,
-        7.76,
-        9.98,
-        13.85,
-        2.08,
-        5.19,
-        36.57
+        16,
+        5.2,
+        3.49,
+        7.81,
+        10.01,
+        13.82,
+        2.09,
+        5.2,
+        36.38
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31937,24 +31943,24 @@
       "predictedScore": "2–2",
       "alternativeScore": "2–1",
       "probabilities": [
-        44.36,
+        44.6,
         19.25,
-        36.39
+        36.15
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        29.56,
-        5.55,
-        3.33,
-        10.98,
+        29.76,
+        5.54,
+        3.31,
+        11.03,
         8.16,
-        9.42,
-        3.81,
-        5.55,
-        23.64
+        9.38,
+        3.82,
+        5.54,
+        23.46
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -31970,10 +31976,10 @@
       "alternativeScore": "1–2",
       "probabilities": [
         10,
-        16,
-        74
+        14,
+        76
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "odds-rule-v1",
       "basis": "public pre-match odds + illustrative score rules",
       "isCup": false,
@@ -32001,24 +32007,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        37.72,
-        29.33,
-        32.95
+        41.1,
+        28.57,
+        30.33
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.16,
-        4.78,
-        1.38,
-        13.03,
-        19.77,
-        11.66,
-        1.53,
-        4.78,
-        19.91
+        25.58,
+        4.81,
+        1.35,
+        13.82,
+        18.95,
+        10.76,
+        1.7,
+        4.81,
+        18.22
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32033,24 +32039,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        37.69,
-        27.66,
-        34.65
+        37.85,
+        27.67,
+        34.48
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.34,
+        23.47,
         5.01,
-        1.64,
-        12.6,
+        1.63,
+        12.64,
         17.64,
-        11.76,
+        11.72,
         1.75,
         5.01,
-        21.25
+        21.13
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32385,24 +32391,24 @@
       "predictedScore": "1–2",
       "alternativeScore": "1–3",
       "probabilities": [
-        21.8,
-        18.17,
-        60.03
+        21.97,
+        18.23,
+        59.8
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        13.38,
-        4.89,
-        3.99,
-        6.44,
-        8.38,
-        14.13,
-        1.98,
-        4.89,
-        41.92
+        13.49,
+        4.91,
+        3.98,
+        6.49,
+        8.41,
+        14.1,
+        1.99,
+        4.91,
+        41.72
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32479,26 +32485,26 @@
       "homeName": "Atalanta",
       "awayName": "AS Roma",
       "predictedScore": "2–1",
-      "alternativeScore": "1–1",
+      "alternativeScore": "3–1",
       "probabilities": [
-        58.89,
-        18.85,
-        22.26
+        59.11,
+        18.8,
+        22.09
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        40.81,
-        4.94,
-        1.93,
-        14.28,
-        8.97,
-        6.7,
+        40.99,
+        4.93,
+        1.92,
+        14.31,
+        8.95,
+        6.65,
         3.8,
-        4.94,
-        13.63
+        4.93,
+        13.52
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -32606,27 +32612,27 @@
       "awayCode": "ita.1:2572",
       "homeName": "Cagliari",
       "awayName": "Como",
-      "predictedScore": "0–1",
-      "alternativeScore": "0–0",
+      "predictedScore": "0–0",
+      "alternativeScore": "0–1",
       "probabilities": [
-        26.21,
-        32.77,
-        41.02
+        28.78,
+        32.55,
+        38.67
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        15.21,
-        4.11,
-        1.19,
-        10.16,
-        24.54,
-        14.83,
-        0.84,
-        4.11,
-        25.01
+        16.88,
+        4.25,
+        1.2,
+        10.95,
+        24.04,
+        14.04,
+        0.95,
+        4.25,
+        23.44
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33025,24 +33031,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        55.62,
-        22.74,
-        21.64
+        55.81,
+        22.69,
+        21.5
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        37.17,
-        4.77,
-        1.35,
-        15.74,
-        13.21,
-        7.4,
+        37.36,
+        4.75,
+        1.34,
+        15.77,
+        13.18,
+        7.35,
         2.7,
-        4.77,
-        12.89
+        4.75,
+        12.8
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33281,24 +33287,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        52.27,
-        24.46,
-        23.27
+        52.45,
+        24.42,
+        23.13
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        34.3,
-        4.79,
+        34.44,
+        4.78,
         1.31,
-        15.58,
-        14.88,
-        8.11,
+        15.62,
+        14.86,
+        8.07,
         2.39,
-        4.79,
-        13.85
+        4.78,
+        13.75
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33345,24 +33351,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        35.61,
-        26.1,
-        38.29
+        35.79,
+        26.11,
+        38.1
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.1,
+        22.22,
         5.21,
         2,
-        11.61,
-        15.68,
-        12.31,
-        1.9,
+        11.66,
+        15.69,
+        12.26,
+        1.91,
         5.21,
-        23.98
+        23.84
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33473,24 +33479,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        35.64,
-        25.72,
-        38.64
+        35.82,
+        25.73,
+        38.45
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.17,
+        22.29,
         5.25,
-        2.08,
-        11.51,
-        15.23,
-        12.28,
-        1.96,
+        2.07,
+        11.56,
+        15.24,
+        12.24,
+        1.97,
         5.25,
-        24.27
+        24.13
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33665,24 +33671,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "1–0",
       "probabilities": [
-        70.31,
-        17.9,
-        11.79
+        70.47,
+        17.83,
+        11.7
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        49.86,
-        3.63,
-        0.75,
-        17.7,
-        10.65,
-        4.28,
+        50.03,
+        3.61,
+        0.74,
+        17.71,
+        10.61,
+        4.25,
         2.74,
-        3.63,
-        6.76
+        3.61,
+        6.7
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33761,24 +33767,24 @@
       "predictedScore": "3–0",
       "alternativeScore": "2–0",
       "probabilities": [
-        80.23,
-        12.01,
-        7.76
+        80.94,
+        11.68,
+        7.38
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        60.84,
-        2.9,
-        0.66,
-        16.07,
-        6.22,
-        2.66,
-        3.31,
-        2.9,
-        4.44
+        61.65,
+        2.81,
+        0.62,
+        16.02,
+        6.06,
+        2.54,
+        3.27,
+        2.81,
+        4.22
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -33825,24 +33831,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        43.3,
-        23.4,
-        33.3
+        43.5,
+        23.39,
+        33.11
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        28.01,
+        28.14,
         5.41,
-        2.21,
-        12.63,
-        12.58,
-        10.25,
-        2.67,
+        2.2,
+        12.68,
+        12.57,
+        10.21,
+        2.68,
         5.41,
-        20.83
+        20.7
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35137,24 +35143,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–2",
       "probabilities": [
-        37.25,
-        23.06,
-        39.69
+        37.45,
+        23.07,
+        39.48
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.69,
+        23.83,
         5.49,
-        2.63,
-        11.05,
-        12.07,
-        11.62,
-        2.51,
+        2.62,
+        11.1,
+        12.08,
+        11.57,
+        2.52,
         5.49,
-        25.45
+        25.3
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35169,24 +35175,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        35.16,
-        26.46,
-        38.38
+        35.34,
+        26.47,
+        38.19
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        21.75,
+        21.86,
         5.16,
-        1.95,
-        11.59,
-        16.13,
-        12.44,
+        1.94,
+        11.64,
+        16.14,
+        12.4,
         1.83,
         5.16,
-        23.99
+        23.87
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35201,24 +35207,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        49.77,
-        23.14,
-        27.09
+        49.96,
+        23.11,
+        26.93
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        32.76,
-        5.17,
-        1.79,
-        14.22,
-        12.8,
-        8.76,
+        32.92,
+        5.16,
+        1.78,
+        14.26,
+        12.79,
+        8.72,
         2.78,
-        5.17,
-        16.55
+        5.16,
+        16.43
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35457,24 +35463,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "2–0",
       "probabilities": [
-        70.71,
-        16.43,
-        12.86
+        70.89,
+        16.36,
+        12.75
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        50.91,
-        3.86,
+        51.08,
+        3.84,
         1,
-        16.46,
-        8.72,
-        4.34,
+        16.47,
+        8.68,
+        4.31,
         3.34,
-        3.86,
-        7.51
+        3.84,
+        7.44
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35681,24 +35687,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "2–1",
       "probabilities": [
-        62.33,
-        20.52,
-        17.15
+        62.51,
+        20.47,
+        17.02
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        42.84,
-        4.37,
-        1.13,
-        16.6,
-        11.79,
-        5.95,
+        43,
+        4.36,
+        1.12,
+        16.62,
+        11.76,
+        5.91,
         2.88,
-        4.37,
-        10.07
+        4.36,
+        9.99
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35745,24 +35751,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        48.64,
-        23.66,
-        27.7
+        48.03,
+        23.79,
+        28.18
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        31.83,
-        5.17,
-        1.76,
-        14.15,
-        13.32,
-        9.03,
-        2.66,
-        5.17,
-        16.91
+        31.35,
+        5.19,
+        1.78,
+        14.04,
+        13.42,
+        9.17,
+        2.63,
+        5.19,
+        17.23
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -35937,24 +35943,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "0–0",
       "probabilities": [
-        45.25,
-        30.23,
-        24.52
+        45.41,
+        30.2,
+        24.39
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        28.23,
+        28.34,
         4.31,
-        0.92,
-        15.55,
-        21.6,
-        9.33,
+        0.91,
+        15.59,
+        21.59,
+        9.28,
         1.48,
         4.31,
-        14.27
+        14.19
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -36097,24 +36103,24 @@
       "predictedScore": "1–2",
       "alternativeScore": "1–1",
       "probabilities": [
-        24.7,
-        19.8,
-        55.5
+        24.88,
+        19.85,
+        55.27
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        15.22,
-        5.12,
+        15.34,
+        5.13,
         3.63,
-        7.41,
-        9.55,
-        13.94,
-        2.06,
-        5.12,
-        37.95
+        7.46,
+        9.58,
+        13.91,
+        2.07,
+        5.13,
+        37.75
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -36193,24 +36199,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "1–0",
       "probabilities": [
-        75.69,
-        15.7,
-        8.61
+        73.78,
+        16.45,
+        9.77
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        54.99,
-        3.03,
-        0.53,
-        18.17,
-        9.63,
-        3.23,
-        2.54,
-        3.03,
-        4.85
+        53.17,
+        3.27,
+        0.61,
+        17.96,
+        9.91,
+        3.61,
+        2.66,
+        3.27,
+        5.54
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -36545,24 +36551,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–2",
       "probabilities": [
-        35.92,
-        23.91,
-        40.17
+        36.1,
+        23.92,
+        39.98
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        22.61,
+        22.74,
         5.42,
-        2.47,
-        11.03,
-        13.07,
-        12.06,
-        2.28,
+        2.46,
+        11.08,
+        13.08,
+        12.01,
+        2.29,
         5.42,
-        25.64
+        25.5
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38945,24 +38951,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        48.87,
-        22.39,
-        28.74
+        49.07,
+        22.37,
+        28.56
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        32.27,
-        5.3,
-        2.04,
-        13.61,
-        11.8,
-        8.94,
+        32.43,
+        5.29,
+        2.03,
+        13.65,
+        11.79,
+        8.9,
         2.98,
-        5.3,
-        17.76
+        5.29,
+        17.64
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -38977,24 +38983,24 @@
       "predictedScore": "3–1",
       "alternativeScore": "2–1",
       "probabilities": [
-        75.61,
-        13.11,
-        11.28
+        75.79,
+        13.04,
+        11.17
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        56.54,
-        3.55,
-        1.12,
+        56.73,
+        3.53,
+        1.11,
         15,
-        6,
-        3.5,
-        4.08,
-        3.55,
-        6.66
+        5.97,
+        3.47,
+        4.07,
+        3.53,
+        6.59
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39009,24 +39015,24 @@
       "predictedScore": "1–0",
       "alternativeScore": "1–1",
       "probabilities": [
-        43.79,
-        28.12,
-        28.09
+        47.42,
+        27.04,
+        25.54
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        27.54,
-        4.77,
-        1.27,
-        14.47,
-        18.58,
-        10.05,
-        1.79,
-        4.77,
-        16.76
+        30.28,
+        4.73,
+        1.23,
+        15.19,
+        17.57,
+        9.16,
+        1.96,
+        4.73,
+        15.15
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39041,24 +39047,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        50.51,
-        24.41,
-        25.08
+        49.91,
+        24.56,
+        25.53
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        33.03,
-        4.94,
-        1.46,
-        15.03,
-        14.53,
-        8.56,
-        2.45,
-        4.94,
-        15.06
+        32.56,
+        4.96,
+        1.48,
+        14.92,
+        14.64,
+        8.7,
+        2.43,
+        4.96,
+        15.35
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39073,24 +39079,24 @@
       "predictedScore": "2–0",
       "alternativeScore": "1–0",
       "probabilities": [
-        68.94,
-        18.6,
-        12.46
+        69.1,
+        18.53,
+        12.37
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        48.54,
-        3.72,
-        0.78,
-        17.71,
-        11.15,
-        4.53,
+        48.69,
+        3.71,
+        0.77,
+        17.72,
+        11.11,
+        4.5,
         2.7,
-        3.72,
-        7.15
+        3.71,
+        7.09
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39105,24 +39111,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–0",
       "probabilities": [
-        40.86,
-        25.32,
-        33.82
+        41.05,
+        25.31,
+        33.64
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        25.9,
-        5.27,
-        1.93,
-        12.73,
+        26.04,
+        5.26,
+        1.92,
+        12.78,
         14.79,
-        10.94,
-        2.22,
-        5.27,
-        20.95
+        10.89,
+        2.23,
+        5.26,
+        20.83
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39137,24 +39143,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "1–2",
       "probabilities": [
-        36.68,
-        23.01,
-        40.31
+        36.88,
+        23.02,
+        40.1
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        23.28,
+        23.42,
         5.49,
-        2.67,
-        10.9,
-        12.02,
-        11.75,
-        2.49,
+        2.66,
+        10.95,
+        12.03,
+        11.7,
+        2.5,
         5.49,
-        25.91
+        25.76
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39169,24 +39175,24 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        32.52,
-        28.63,
-        38.85
+        32.68,
+        28.64,
+        38.68
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        19.69,
+        19.8,
         4.86,
-        1.65,
-        11.39,
-        18.91,
-        13.18,
+        1.64,
+        11.44,
+        18.92,
+        13.14,
         1.44,
         4.86,
-        24.02
+        23.9
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39201,24 +39207,24 @@
       "predictedScore": "2–1",
       "alternativeScore": "1–1",
       "probabilities": [
-        48.09,
-        21.15,
-        30.76
+        48.3,
+        21.13,
+        30.57
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        31.97,
-        5.43,
-        2.43,
-        12.78,
-        10.3,
-        9.01,
+        32.14,
+        5.42,
+        2.42,
+        12.83,
+        10.29,
+        8.96,
         3.33,
-        5.43,
-        19.32
+        5.42,
+        19.19
       ],
       "htftModel": "local-poisson-v1"
     },
@@ -39233,27 +39239,27 @@
       "predictedScore": "1–1",
       "alternativeScore": "0–1",
       "probabilities": [
-        33.9,
-        27.17,
-        38.93
+        34.07,
+        27.18,
+        38.75
       ],
-      "capturedAt": "2026-12-31T01:53:25.747Z",
+      "capturedAt": "2027-01-02T14:07:02.650Z",
       "modelVersion": "local-poisson-v1",
       "basis": "completed regulation-time results + independent Poisson baseline",
       "isCup": false,
       "htft": [
-        20.79,
+        20.9,
         5.06,
-        1.86,
-        11.44,
-        17.04,
-        12.8,
-        1.67,
+        1.85,
+        11.49,
+        17.05,
+        12.76,
+        1.68,
         5.06,
-        24.28
+        24.15
       ],
       "htftModel": "local-poisson-v1"
     }
   ],
-  "updatedAt": "2027-01-02T06:49:01.427Z"
+  "updatedAt": "2027-01-02T14:07:02.662Z"
 }
